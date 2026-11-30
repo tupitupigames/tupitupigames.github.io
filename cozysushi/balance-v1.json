@@ -162,7 +162,7 @@
     "startingChance": 0.20,
     "missedRollMultiplier": 1.1,
     "missedRollTableIncrement": 0.25,
-    "occupiedClockRate": 0.25
+    "occupiedClockRate": 0.1
   },
   "santaSpawn": {
     "giftboxesPerDay": 3,
