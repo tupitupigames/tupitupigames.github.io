@@ -8,8 +8,9 @@
 /* Keep the welcome copy readable beneath the restaurant illustration. */
 .hero-picture figcaption{flex-direction:column;align-items:flex-start;gap:6px;font-size:12px;line-height:1.7}
 
-.game-boards{grid-template-columns:1.25fr 1fr 1fr;gap:14px}
-.game-boards img{width:auto;max-width:100%;max-height:325px;margin:auto;aspect-ratio:auto;border:1px solid var(--line);border-radius:5px;image-rendering:auto}
+.game-boards{grid-template-columns:minmax(0,1.65fr) repeat(3,minmax(0,1fr));gap:14px}
+.game-boards img{width:auto;max-width:100%;max-height:275px;margin:auto;aspect-ratio:auto;border:1px solid var(--line);border-radius:5px;image-rendering:auto}
+.game-boards .featured-board img{max-height:365px}
 .policy{max-width:820px;padding-block:52px 64px}
 .policy h1{font-size:clamp(36px,6vw,56px);margin-bottom:18px}
 .policy h2{font-size:25px;border-top:1px solid var(--line);padding-top:18px;margin:30px 0 12px}
@@ -69,6 +70,6 @@
 }
 @media(max-width:680px){.honeycomb{inset:-23px -12px auto auto;transform:scale(.75);transform-origin:top right}}
 @media(max-width:680px){
-  .game-boards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .game-boards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .game-boards .featured-board{grid-column:1 / -1}
 }
