@@ -174,7 +174,7 @@
   "patronFondness": {
     "happyGainPercent": 2,
     "minimumHappyGain": 0.05,
-    "angryLossPercent": 10,
+    "angryLossPercent": 2.5,
     "gainBelowHungerLeftPercent": 50,
     "lossAtOrAboveHungerLeftPercent": 75
   },
