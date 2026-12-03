@@ -1,5 +1,9 @@
 {
   "schemaVersion": 1,
+  "speedPowerUp": {
+    "multiplier": 5,
+    "durationSeconds": 120
+  },
   "dailyMissionTargets": {
     "PlatesWashed": [
       [
