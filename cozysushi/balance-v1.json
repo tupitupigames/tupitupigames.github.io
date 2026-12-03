@@ -166,6 +166,8 @@
     "startingChance": 0.20,
     "missedRollMultiplier": 1.1,
     "missedRollTableIncrement": 0.25,
+    "manualSushiServingOddsMultiplier": 1,
+    "manualSushiServingRollChance": 0,
     "occupiedClockRate": 0.1
   },
   "santaSpawn": {
