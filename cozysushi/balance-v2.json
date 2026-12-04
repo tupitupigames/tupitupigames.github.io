@@ -505,7 +505,7 @@
       "unlockCoins": 75000,
       "unlockStars": 15000,
       "basePrice": 4.75,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 23
     },
     "sushi:12:2": {
@@ -513,7 +513,7 @@
       "unlockCoins": 80000,
       "unlockStars": 16000,
       "basePrice": 5.25,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 26
     },
     "sushi:13:0": {
@@ -808,8 +808,8 @@
       "name": "Natto gunkan",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 1.25,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi:34:3": {
@@ -841,7 +841,7 @@
       "unlockCoins": 75000,
       "unlockStars": 15000,
       "basePrice": 4.0,
-      "baseStars": 1,
+      "baseStars": 0,
       "pricePerTenPortions": 25
     },
     "sushi:36:3": {
@@ -889,7 +889,7 @@
       "unlockCoins": 60000,
       "unlockStars": 12000,
       "basePrice": 3.75,
-      "baseStars": 1,
+      "baseStars": 0,
       "pricePerTenPortions": 18
     },
     "sushi:40:0": {
@@ -904,7 +904,7 @@
       "name": "Kani stick sashimi",
       "unlockCoins": 15000,
       "unlockStars": 3000,
-      "basePrice": 1.25,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 11
     },
@@ -912,7 +912,7 @@
       "name": "Kani stick gunkan",
       "unlockCoins": 12500,
       "unlockStars": 2500,
-      "basePrice": 1.0,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 10
     },
@@ -921,7 +921,7 @@
       "unlockCoins": 100000,
       "unlockStars": 20000,
       "basePrice": 5.5,
-      "baseStars": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 42
     },
     "sushi:4:0": {
@@ -937,15 +937,15 @@
       "unlockCoins": 10000,
       "unlockStars": 2000,
       "basePrice": 0.5,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi:4:2": {
       "name": "Tamago sashimi",
       "unlockCoins": 0,
       "unlockStars": 0,
-      "basePrice": 1.25,
-      "baseStars": 0,
+      "basePrice": 0.5,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi:5:1": {
@@ -976,7 +976,7 @@
       "name": "Ikura gunkan",
       "unlockCoins": 45000,
       "unlockStars": 9000,
-      "basePrice": 2.25,
+      "basePrice": 1.5,
       "baseStars": 1,
       "pricePerTenPortions": 10
     },
@@ -985,15 +985,15 @@
       "unlockCoins": 17500,
       "unlockStars": 3500,
       "basePrice": 1.0,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi:7:2": {
       "name": "Lotus root sashimi",
       "unlockCoins": 22500,
       "unlockStars": 4500,
-      "basePrice": 1.25,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1.25,
       "pricePerTenPortions": 6
     },
     "sushi:8:0": {
@@ -1001,7 +1001,7 @@
       "unlockCoins": 17500,
       "unlockStars": 3500,
       "basePrice": 0.75,
-      "baseStars": 1,
+      "baseStars": 0,
       "pricePerTenPortions": 8
     },
     "sushi:8:1": {
@@ -1092,63 +1092,63 @@
       "name": "Salmon Onion Nigiri",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 2.16,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:149": {
       "name": "Salmon Cheese Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 2.24,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:150": {
       "name": "Salmon Garlic Chips Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 2.3,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:151": {
       "name": "Tuna Cheese Nigiri",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:152": {
       "name": "Tuna Scallion Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:153": {
       "name": "Salmon belly Yuzu Nigiri",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 2.43,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:154": {
       "name": "Ootoro Wasabi Nigiri",
       "unlockCoins": 13000,
       "unlockStars": 3000,
-      "basePrice": 2.7,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:155": {
       "name": "Tamago Mayo Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.54,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1156,7 +1156,7 @@
       "name": "Tamago Scallion Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.56,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1164,23 +1164,23 @@
       "name": "Shrimp Mayo Nigiri",
       "unlockCoins": 5500,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:158": {
       "name": "Unagi Garlic Chips Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 2.7,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:159": {
       "name": "Ika Shiso Nigiri",
       "unlockCoins": 5500,
       "unlockStars": 1500,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 8
     },
@@ -1188,47 +1188,47 @@
       "name": "Lotus root Yuzu Nigiri",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 1.08,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:161": {
       "name": "Mackerel Ginger Nigiri",
       "unlockCoins": 4500,
       "unlockStars": 1000,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:162": {
       "name": "Bonito Scallion Nigiri",
       "unlockCoins": 6000,
       "unlockStars": 1500,
-      "basePrice": 2.16,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 10
     },
     "sushi-variation:163": {
       "name": "Octopus Ponzu Nigiri",
       "unlockCoins": 6000,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:164": {
       "name": "Scallop Butter Nigiri",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 2.7,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:165": {
       "name": "Avocado Garlic Chips Nigiri",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1236,7 +1236,7 @@
       "name": "Shiitake Teriyaki Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1244,7 +1244,7 @@
       "name": "Inari Garlic Chips Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1252,111 +1252,111 @@
       "name": "Salmon Cheese Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:169": {
       "name": "Salmon Avocado Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:170": {
       "name": "Salmon Scallion Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.725,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:171": {
       "name": "Tuna Chili Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.08,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:172": {
       "name": "Tuna Mayo Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.12,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:173": {
       "name": "Tuna Cucumber Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.15,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:174": {
       "name": "Salmon belly Chili Mayo Maki",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:175": {
       "name": "Ootoro Scallion Maki",
       "unlockCoins": 11000,
       "unlockStars": 2500,
-      "basePrice": 2.97,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:176": {
       "name": "Tamago Cheese Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.54,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi-variation:177": {
       "name": "Tamago Mayo Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.56,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi-variation:178": {
       "name": "Ika Rice Crackers Maki",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 3
     },
     "sushi-variation:179": {
       "name": "Ikura Cucumber Maki",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 1.08,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:180": {
       "name": "Tobiko Mayo Maki",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:181": {
       "name": "Cucumber Garlic Chips Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.54,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1364,7 +1364,7 @@
       "name": "Avocado Jalapeno Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1372,7 +1372,7 @@
       "name": "Avocado Mayo Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.84,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1380,7 +1380,7 @@
       "name": "Corn Chili Mayo Gunkan",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.54,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1388,7 +1388,7 @@
       "name": "Corn Cheese Gunkan",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.56,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1396,7 +1396,7 @@
       "name": "Corn Mayo Gunkan",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.575,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1404,7 +1404,7 @@
       "name": "Wakame Garlic Chips Gunkan",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1412,7 +1412,7 @@
       "name": "Wakame Ginger Gunkan",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.84,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -1420,23 +1420,23 @@
       "name": "Natto Scallion Gunkan",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:190": {
       "name": "Natto Mustard Gunkan",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:191": {
       "name": "Ikura Shiso Gunkan",
       "unlockCoins": 11500,
       "unlockStars": 2500,
-      "basePrice": 2.43,
+      "basePrice": 2.5,
       "baseStars": 1,
       "pricePerTenPortions": 10
     },
@@ -1444,15 +1444,15 @@
       "name": "Tobiko Chili Mayo Gunkan",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:193": {
       "name": "Uni Yuzu Gunkan",
       "unlockCoins": 15500,
       "unlockStars": 3500,
-      "basePrice": 4.86,
+      "basePrice": 4.75,
       "baseStars": 1,
       "pricePerTenPortions": 29
     },
@@ -1460,119 +1460,119 @@
       "name": "Salmon Yuzu Sashimi",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 3.24,
-      "baseStars": 0,
+      "basePrice": 3.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:195": {
       "name": "Tuna Garlic Chips Sashimi",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 2.7,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:196": {
       "name": "Caviar Shiso Sashimi",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 5.67,
-      "baseStars": 0,
+      "basePrice": 5.75,
+      "baseStars": 1,
       "pricePerTenPortions": 28
     },
     "sushi-variation:197": {
       "name": "Sea bream Ponzu Sashimi",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.89,
-      "baseStars": 0,
+      "basePrice": 2,
+      "baseStars": 1,
       "pricePerTenPortions": 9
     },
     "sushi-variation:198": {
       "name": "Salmon Sweet Chili Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 2.16,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:199": {
       "name": "Salmon Teriyaki Nigiri",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 2.24,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:200": {
       "name": "Salmon Avocado Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 2.3,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:201": {
       "name": "Tuna Chili Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.725,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:202": {
       "name": "Tuna Wasabi Nigiri",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:203": {
       "name": "Tuna Ponzu Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:204": {
       "name": "Salmon belly Onion Nigiri",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 2.52,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:205": {
       "name": "Salmon belly Garlic Chips Nigiri",
       "unlockCoins": 9000,
       "unlockStars": 2000,
-      "basePrice": 2.587,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:206": {
       "name": "Ootoro Miso Glaze Nigiri",
       "unlockCoins": 13500,
       "unlockStars": 3000,
-      "basePrice": 2.8,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:207": {
       "name": "Ootoro Cheese Nigiri",
       "unlockCoins": 14000,
       "unlockStars": 3000,
-      "basePrice": 2.875,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:208": {
       "name": "Tamago Teriyaki Nigiri",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.575,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1580,7 +1580,7 @@
       "name": "Tamago Crispy Shallots Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.54,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1588,39 +1588,39 @@
       "name": "Shrimp Avocado Nigiri",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:211": {
       "name": "Shrimp Scallion Nigiri",
       "unlockCoins": 5500,
       "unlockStars": 1500,
-      "basePrice": 1.438,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:212": {
       "name": "Shrimp Jalapeno Nigiri",
       "unlockCoins": 6000,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:213": {
       "name": "Lotus root Shiso Nigiri",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.12,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:214": {
       "name": "Ika Ginger Nigiri",
       "unlockCoins": 4500,
       "unlockStars": 1000,
-      "basePrice": 0.84,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 8
     },
@@ -1628,7 +1628,7 @@
       "name": "Ika Ponzu Nigiri",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 0.862,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 8
     },
@@ -1636,335 +1636,335 @@
       "name": "Caviar Scallion Nigiri",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 5.13,
-      "baseStars": 0,
+      "basePrice": 5.5,
+      "baseStars": 1,
       "pricePerTenPortions": 25
     },
     "sushi-variation:217": {
       "name": "Caviar Yuzu Nigiri",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 5.32,
-      "baseStars": 0,
+      "basePrice": 5.5,
+      "baseStars": 1,
       "pricePerTenPortions": 26
     },
     "sushi-variation:218": {
       "name": "Amberjack Shiso Nigiri",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 2.43,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 12
     },
     "sushi-variation:219": {
       "name": "Amberjack Ponzu Nigiri",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 2.52,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 12
     },
     "sushi-variation:220": {
       "name": "Sea bream Pickled Radish Nigiri",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:221": {
       "name": "Sea bream Ginger Nigiri",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:222": {
       "name": "Mackerel Pickled Red Onion Nigiri",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:223": {
       "name": "Mackerel Ponzu Nigiri",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 1.438,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:224": {
       "name": "Abalone Yuzu Nigiri",
       "unlockCoins": 13500,
       "unlockStars": 3000,
-      "basePrice": 2.97,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 14
     },
     "sushi-variation:225": {
       "name": "Abalone Ponzu Nigiri",
       "unlockCoins": 14000,
       "unlockStars": 3000,
-      "basePrice": 3.08,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 15
     },
     "sushi-variation:226": {
       "name": "Baby octopus Shiso Gunkan",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:227": {
       "name": "Baby octopus Ginger Gunkan",
       "unlockCoins": 4500,
       "unlockStars": 1000,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:228": {
       "name": "Bonito Ginger Nigiri",
       "unlockCoins": 6000,
       "unlockStars": 1500,
-      "basePrice": 2.24,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 11
     },
     "sushi-variation:229": {
       "name": "Bonito Chili Nigiri",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 2.3,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 11
     },
     "sushi-variation:230": {
       "name": "Octopus Miso Glaze Nigiri",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:231": {
       "name": "Octopus Lime Nigiri",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 1.438,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:232": {
       "name": "Scallop Yuzu Nigiri",
       "unlockCoins": 9500,
       "unlockStars": 2000,
-      "basePrice": 2.8,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 14
     },
     "sushi-variation:233": {
       "name": "Scallop Tempura Crunch Nigiri",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 2.875,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 14
     },
     "sushi-variation:234": {
       "name": "Surf clam Ponzu Nigiri",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 2.43,
-      "baseStars": 0,
+      "basePrice": 2.5,
+      "baseStars": 1,
       "pricePerTenPortions": 12
     },
     "sushi-variation:235": {
       "name": "Ark shell Ginger Nigiri",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 2.16,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 10
     },
     "sushi-variation:236": {
       "name": "Sweet shrimp Yuzu Nigiri",
       "unlockCoins": 9500,
       "unlockStars": 2000,
-      "basePrice": 1.89,
-      "baseStars": 0,
+      "basePrice": 2,
+      "baseStars": 1,
       "pricePerTenPortions": 9
     },
     "sushi-variation:237": {
       "name": "Snow crab Butter Nigiri",
       "unlockCoins": 11500,
       "unlockStars": 2500,
-      "basePrice": 3.24,
-      "baseStars": 0,
+      "basePrice": 3.25,
+      "baseStars": 1,
       "pricePerTenPortions": 16
     },
     "sushi-variation:238": {
       "name": "Salmon Tempura Crunch Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:239": {
       "name": "Salmon Kimchi Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:240": {
       "name": "Salmon Teriyaki Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.725,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:241": {
       "name": "Tuna Pickled Radish Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 1.08,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:242": {
       "name": "Tuna Crispy Shallots Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.12,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:243": {
       "name": "Tuna Jalapeno Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.15,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:244": {
       "name": "Salmon belly Avocado Maki",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:245": {
       "name": "Salmon belly Red Pepper Maki",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 1.725,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:246": {
       "name": "Ootoro Sweet Chili Maki",
       "unlockCoins": 12000,
       "unlockStars": 2500,
-      "basePrice": 3.08,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:247": {
       "name": "Ootoro Roasted Tomato Maki",
       "unlockCoins": 11000,
       "unlockStars": 2500,
-      "basePrice": 3.162,
-      "baseStars": 0,
+      "basePrice": 3.25,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:248": {
       "name": "Tamago Roasted Tomato Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.575,
-      "baseStars": 0,
+      "basePrice": 0.75,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi-variation:249": {
       "name": "Tamago Teriyaki Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.54,
-      "baseStars": 0,
+      "basePrice": 0.75,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi-variation:250": {
       "name": "Tamago Carrot Ribbons Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.56,
-      "baseStars": 0,
+      "basePrice": 0.75,
+      "baseStars": 1,
       "pricePerTenPortions": 2
     },
     "sushi-variation:251": {
       "name": "Ika Ginger Maki",
       "unlockCoins": 4500,
       "unlockStars": 1000,
-      "basePrice": 0.84,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 3
     },
     "sushi-variation:252": {
       "name": "Ika Jalapeno Maki",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 0.862,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 3
     },
     "sushi-variation:253": {
       "name": "Ika Mushroom Maki",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 0.81,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 3
     },
     "sushi-variation:254": {
       "name": "Ikura Mushroom Maki",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 1.12,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:255": {
       "name": "Ikura Tempura Crunch Maki",
       "unlockCoins": 10500,
       "unlockStars": 2500,
-      "basePrice": 1.15,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:256": {
       "name": "Ootoro Wasabi Maki",
       "unlockCoins": 11000,
       "unlockStars": 2500,
-      "basePrice": 2.97,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:257": {
       "name": "Cucumber Pickled Radish Maki",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.56,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -1972,55 +1972,55 @@
       "name": "Tobiko Red Pepper Maki",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 1.4,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:259": {
       "name": "Tobiko Rice Crackers Maki",
       "unlockCoins": 6000,
       "unlockStars": 1500,
-      "basePrice": 1.438,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:260": {
       "name": "Tobiko Chili Mayo Maki",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:261": {
       "name": "Ikura Edamame Maki",
       "unlockCoins": 10500,
       "unlockStars": 2500,
-      "basePrice": 1.08,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:262": {
       "name": "Ika Sweet Chili Maki",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 0.84,
-      "baseStars": 0,
+      "basePrice": 1,
+      "baseStars": 1,
       "pricePerTenPortions": 3
     },
     "sushi-variation:263": {
       "name": "Salmon belly Mushroom Maki",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:264": {
       "name": "Cucumber Edamame Maki",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.575,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -2028,7 +2028,7 @@
       "name": "Cucumber Jalapeno Maki",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.54,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -2036,7 +2036,7 @@
       "name": "Avocado Roasted Tomato Nigiri",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.862,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -2044,7 +2044,7 @@
       "name": "Avocado Rice Crackers Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -2052,7 +2052,7 @@
       "name": "Corn Carrot Ribbons Gunkan",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.54,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -2060,7 +2060,7 @@
       "name": "Corn Tempura Crunch Gunkan",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 0.56,
+      "basePrice": 0.75,
       "baseStars": 1,
       "pricePerTenPortions": 7
     },
@@ -2068,7 +2068,7 @@
       "name": "Wakame Edamame Gunkan",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.862,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -2076,7 +2076,7 @@
       "name": "Wakame Lime Gunkan",
       "unlockCoins": 2500,
       "unlockStars": 500,
-      "basePrice": 0.81,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -2084,23 +2084,23 @@
       "name": "Natto Miso Glaze Gunkan",
       "unlockCoins": 3000,
       "unlockStars": 1000,
-      "basePrice": 1.438,
-      "baseStars": 0,
+      "basePrice": 1.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:273": {
       "name": "Natto Kimchi Gunkan",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 1.35,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:274": {
       "name": "Ikura Pickled Radish Gunkan",
       "unlockCoins": 11000,
       "unlockStars": 2500,
-      "basePrice": 2.52,
+      "basePrice": 2.5,
       "baseStars": 1,
       "pricePerTenPortions": 10
     },
@@ -2108,7 +2108,7 @@
       "name": "Ikura Rice Crackers Gunkan",
       "unlockCoins": 11500,
       "unlockStars": 2500,
-      "basePrice": 2.587,
+      "basePrice": 2.5,
       "baseStars": 1,
       "pricePerTenPortions": 10
     },
@@ -2116,55 +2116,55 @@
       "name": "Tobiko Carrot Ribbons Gunkan",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:277": {
       "name": "Tobiko Sweet Chili Gunkan",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 1.725,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 6
     },
     "sushi-variation:278": {
       "name": "Salmon Pickled Red Onion Sashimi",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 3.36,
-      "baseStars": 0,
+      "basePrice": 3.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:279": {
       "name": "Salmon Teriyaki Sashimi",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 3.45,
-      "baseStars": 0,
+      "basePrice": 3.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:280": {
       "name": "Tuna Chili Sashimi",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 2.8,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:281": {
       "name": "Tuna Edamame Sashimi",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 2.875,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:282": {
       "name": "Ootoro Pickled Red Onion Sashimi",
       "unlockCoins": 16000,
       "unlockStars": 3500,
-      "basePrice": 4.05,
+      "basePrice": 4,
       "baseStars": 1,
       "pricePerTenPortions": 18
     },
@@ -2172,7 +2172,7 @@
       "name": "Ootoro Mushroom Sashimi",
       "unlockCoins": 15000,
       "unlockStars": 3000,
-      "basePrice": 4.2,
+      "basePrice": 4.25,
       "baseStars": 1,
       "pricePerTenPortions": 18
     },
@@ -2180,135 +2180,135 @@
       "name": "Salmon belly Kimchi Sashimi",
       "unlockCoins": 10500,
       "unlockStars": 2500,
-      "basePrice": 3.51,
-      "baseStars": 0,
+      "basePrice": 3.5,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:285": {
       "name": "Salmon belly Tempura Crunch Sashimi",
       "unlockCoins": 11000,
       "unlockStars": 2500,
-      "basePrice": 3.64,
-      "baseStars": 0,
+      "basePrice": 3.75,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:286": {
       "name": "Caviar Yuzu Sashimi",
       "unlockCoins": 8000,
       "unlockStars": 2000,
-      "basePrice": 5.88,
-      "baseStars": 0,
+      "basePrice": 6,
+      "baseStars": 1,
       "pricePerTenPortions": 29
     },
     "sushi-variation:287": {
       "name": "Caviar Red Pepper Sashimi",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 6.036,
-      "baseStars": 0,
+      "basePrice": 6,
+      "baseStars": 1,
       "pricePerTenPortions": 30
     },
     "sushi-variation:288": {
       "name": "Amberjack Carrot Ribbons Sashimi",
       "unlockCoins": 10000,
       "unlockStars": 2000,
-      "basePrice": 2.7,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:289": {
       "name": "Amberjack Chili Sashimi",
       "unlockCoins": 9000,
       "unlockStars": 2000,
-      "basePrice": 2.8,
-      "baseStars": 0,
+      "basePrice": 2.75,
+      "baseStars": 1,
       "pricePerTenPortions": 14
     },
     "sushi-variation:290": {
       "name": "Sea bream Lime Sashimi",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 1.96,
-      "baseStars": 0,
+      "basePrice": 2,
+      "baseStars": 1,
       "pricePerTenPortions": 9
     },
     "sushi-variation:291": {
       "name": "Sea bream Crispy Shallots Sashimi",
       "unlockCoins": 9000,
       "unlockStars": 2000,
-      "basePrice": 2.012,
-      "baseStars": 0,
+      "basePrice": 2,
+      "baseStars": 1,
       "pricePerTenPortions": 10
     },
     "sushi-variation:292": {
       "name": "Mackerel Kimchi Sashimi",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 1.62,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 8
     },
     "sushi-variation:293": {
       "name": "Mackerel Pickled Red Onion Sashimi",
       "unlockCoins": 5500,
       "unlockStars": 1500,
-      "basePrice": 1.68,
-      "baseStars": 0,
+      "basePrice": 1.75,
+      "baseStars": 1,
       "pricePerTenPortions": 8
     },
     "sushi-variation:294": {
       "name": "Octopus Tempura Crunch Sashimi",
       "unlockCoins": 8500,
       "unlockStars": 2000,
-      "basePrice": 2.16,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 10
     },
     "sushi-variation:295": {
       "name": "Octopus Red Pepper Sashimi",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 2.24,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 11
     },
     "sushi-variation:296": {
       "name": "Scallop Miso Glaze Sashimi",
       "unlockCoins": 11500,
       "unlockStars": 2500,
-      "basePrice": 3.51,
-      "baseStars": 0,
+      "basePrice": 3.5,
+      "baseStars": 1,
       "pricePerTenPortions": 17
     },
     "sushi-variation:297": {
       "name": "Scallop Butter Sashimi",
       "unlockCoins": 12000,
       "unlockStars": 2500,
-      "basePrice": 3.64,
-      "baseStars": 0,
+      "basePrice": 3.75,
+      "baseStars": 1,
       "pricePerTenPortions": 18
     },
     "sushi-variation:298": {
       "name": "Salmon Truffle Nigiri",
       "unlockCoins": 4000,
       "unlockStars": 1000,
-      "basePrice": 2.3,
-      "baseStars": 0,
+      "basePrice": 2.25,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:299": {
       "name": "Scallop Truffle Nigiri",
       "unlockCoins": 10500,
       "unlockStars": 2500,
-      "basePrice": 2.875,
-      "baseStars": 0,
+      "basePrice": 3,
+      "baseStars": 1,
       "pricePerTenPortions": 14
     },
     "sushi-variation:300": {
       "name": "Ootoro Truffle Sashimi",
       "unlockCoins": 16000,
       "unlockStars": 3500,
-      "basePrice": 4.312,
+      "basePrice": 4.25,
       "baseStars": 1,
       "pricePerTenPortions": 18
     },
@@ -2316,7 +2316,7 @@
       "name": "Avocado Truffle Nigiri",
       "unlockCoins": 3500,
       "unlockStars": 1000,
-      "basePrice": 0.862,
+      "basePrice": 1,
       "baseStars": 1,
       "pricePerTenPortions": 9
     },
@@ -2325,7 +2325,7 @@
       "unlockCoins": 9500,
       "unlockStars": 2000,
       "basePrice": 2.75,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:303": {
@@ -2333,7 +2333,7 @@
       "unlockCoins": 14000,
       "unlockStars": 3000,
       "basePrice": 3.0,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 13
     },
     "sushi-variation:304": {
@@ -2341,7 +2341,7 @@
       "unlockCoins": 10500,
       "unlockStars": 2500,
       "basePrice": 3.0,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 15
     },
     "sushi-variation:305": {
@@ -2349,7 +2349,7 @@
       "unlockCoins": 7500,
       "unlockStars": 1500,
       "basePrice": 5.25,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 26
     },
     "sushi-variation:306": {
@@ -2357,7 +2357,7 @@
       "unlockCoins": 4500,
       "unlockStars": 1000,
       "basePrice": 2.5,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 7
     },
     "sushi-variation:307": {
@@ -2365,7 +2365,7 @@
       "unlockCoins": 6500,
       "unlockStars": 1500,
       "basePrice": 2.0,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:308": {
@@ -2373,7 +2373,7 @@
       "unlockCoins": 5000,
       "unlockStars": 1000,
       "basePrice": 1.75,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 8
     },
     "sushi-variation:309": {
@@ -2388,7 +2388,7 @@
       "name": "Wagyu Garlic Chips Nigiri",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 4.59,
+      "basePrice": 4.5,
       "baseStars": 1,
       "pricePerTenPortions": 27
     },
@@ -2396,7 +2396,7 @@
       "name": "Wagyu Wasabi Nigiri",
       "unlockCoins": 7000,
       "unlockStars": 1500,
-      "basePrice": 4.76,
+      "basePrice": 4.75,
       "baseStars": 1,
       "pricePerTenPortions": 28
     },
@@ -2404,7 +2404,7 @@
       "name": "Wagyu Scallion Gunkan",
       "unlockCoins": 6500,
       "unlockStars": 1500,
-      "basePrice": 5.13,
+      "basePrice": 5.25,
       "baseStars": 1,
       "pricePerTenPortions": 30
     },
@@ -2412,7 +2412,7 @@
       "name": "Wagyu Kimchi Gunkan",
       "unlockCoins": 7500,
       "unlockStars": 1500,
-      "basePrice": 5.32,
+      "basePrice": 5.25,
       "baseStars": 1,
       "pricePerTenPortions": 31
     },
@@ -2420,16 +2420,16 @@
       "name": "Baby octopus Yuzu Sashimi",
       "unlockCoins": 5000,
       "unlockStars": 1000,
-      "basePrice": 1.15,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:315": {
       "name": "Baby octopus Wasabi Sashimi",
       "unlockCoins": 5500,
       "unlockStars": 1500,
-      "basePrice": 1.15,
-      "baseStars": 0,
+      "basePrice": 1.25,
+      "baseStars": 1,
       "pricePerTenPortions": 5
     },
     "sushi-variation:320": {
@@ -2437,7 +2437,7 @@
       "unlockCoins": 12000,
       "unlockStars": 2500,
       "basePrice": 3.75,
-      "baseStars": 0,
+      "baseStars": 1,
       "pricePerTenPortions": 16
     }
   }
