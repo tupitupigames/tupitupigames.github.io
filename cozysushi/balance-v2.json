@@ -182,9 +182,10 @@
     "endDay": 31
   },
   "patronFondness": {
-    "happyGainPercent": 2,
-    "minimumHappyGain": 0.05,
-    "angryLossPercent": 2.5,
+    "happyGainPercent": 1,
+    "minimumHappyGain": 0.01,
+    "angryLossPercent": 1.5,
+    "patienceSecondsPerHeart": 1,
     "gainBelowHungerLeftPercent": 50,
     "lossAtOrAboveHungerLeftPercent": 75
   },
