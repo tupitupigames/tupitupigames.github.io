@@ -1,5 +1,11 @@
 {
   "schemaVersion": 2,
+  "stockMatch": {
+    "openingPremiumChance": 0.50,
+    "normalRefillPremiumChance": 0.30,
+    "lateRefillPremiumChance": 1,
+    "bonusRefillPremiumChance": 0.50
+  },
   "showSpeedUpButton": false,
   "showIrasshaiButton": false,
   "showCombinedBoostButton": true,
