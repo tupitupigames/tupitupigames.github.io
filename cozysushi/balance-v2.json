@@ -264,22 +264,22 @@
     "chef": [
       {
         "coins": 0,
-        "stars": 500,
+        "stars": 100,
         "badges": 5
       },
       {
         "coins": 250,
-        "stars": 500,
+        "stars": 250,
         "badges": 5
       },
       {
         "coins": 500,
-        "stars": 1000,
+        "stars": 500,
         "badges": 5
       },
       {
         "coins": 1000,
-        "stars": 2500,
+        "stars": 1000,
         "badges": 10
       },
       {
@@ -289,22 +289,22 @@
       },
       {
         "coins": 1000,
-        "stars": 1000,
+        "stars": 2000,
         "badges": 75
       },
       {
-        "coins": 1000,
-        "stars": 1000,
+        "coins": 10000,
+        "stars": 2000,
         "badges": 150
       },
       {
-        "coins": 1000,
-        "stars": 1000,
+        "coins": 10000,
+        "stars": 2500,
         "badges": 250
       },
       {
-        "coins": 1000,
-        "stars": 1000,
+        "coins": 10000,
+        "stars": 2500,
         "badges": 250
       }
     ],
