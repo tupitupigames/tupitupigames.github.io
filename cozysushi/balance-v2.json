@@ -273,6 +273,31 @@
         "coins": 1000,
         "stars": 2500,
         "badges": 10
+      },
+      {
+        "coins": 1000,
+        "stars": 1000,
+        "badges": 25
+      },
+      {
+        "coins": 1000,
+        "stars": 1000,
+        "badges": 75
+      },
+      {
+        "coins": 1000,
+        "stars": 1000,
+        "badges": 150
+      },
+      {
+        "coins": 1000,
+        "stars": 1000,
+        "badges": 250
+      },
+      {
+        "coins": 1000,
+        "stars": 1000,
+        "badges": 250
       }
     ],
     "washerWorker": [
