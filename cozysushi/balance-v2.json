@@ -177,15 +177,15 @@
     ]
   },
   "patronSpawn": {
-    "intervalSeconds": 15,
+    "intervalSeconds": 30,
     "reductionN": 100.0,
     "reductionPerDiscovery": 1.0,
     "minimumReductionN": 1.0,
-    "startingChance": 0.35,
+    "startingChance": 0.30,
     "missedRollMultiplier": 1.25,
-    "manualSushiServingOddsMultiplier": 1,
+    "manualSushiServingOddsMultiplier": 0.75,
     "manualSushiServingRollChance": 0,
-    "missedRollTableIncrement": 0.5,
+    "missedRollTableIncrement": 0.25,
     "occupiedClockRate": 0.5
   },
   "santaSpawn": {
@@ -196,9 +196,9 @@
     "endDay": 31
   },
   "patronFondness": {
-    "happyGainPercent": 1,
-    "minimumHappyGain": 0.01,
-    "angryLossPercent": 1.5,
+    "happyGainPercent": 0.1,
+    "minimumHappyGain": 0.001,
+    "angryLossPercent": 0.15,
     "patienceSecondsPerHeart": 1,
     "gainBelowHungerLeftPercent": 50,
     "lossAtOrAboveHungerLeftPercent": 75
