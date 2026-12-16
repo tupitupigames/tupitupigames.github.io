@@ -264,92 +264,92 @@
     "chef": [
       {
         "coins": 0,
-        "stars": 100,
+        "stars": 0,
         "badges": 5
       },
       {
-        "coins": 250,
-        "stars": 250,
+        "coins": 0,
+        "stars": 0,
         "badges": 5
       },
       {
-        "coins": 500,
-        "stars": 500,
+        "coins": 0,
+        "stars": 0,
         "badges": 5
       },
       {
-        "coins": 1000,
-        "stars": 1000,
+        "coins": 0,
+        "stars": 0,
         "badges": 10
       },
       {
-        "coins": 1000,
-        "stars": 1000,
+        "coins": 0,
+        "stars": 0,
         "badges": 25
       },
       {
-        "coins": 1000,
-        "stars": 2000,
+        "coins": 0,
+        "stars": 0,
         "badges": 75
       },
       {
-        "coins": 10000,
-        "stars": 2000,
+        "coins": 0,
+        "stars": 0,
         "badges": 150
       },
       {
-        "coins": 10000,
-        "stars": 2500,
+        "coins": 0,
+        "stars": 0,
         "badges": 250
       },
       {
-        "coins": 10000,
-        "stars": 2500,
+        "coins": 0,
+        "stars": 0,
         "badges": 250
       }
     ],
     "washerWorker": [
       {
         "coins": 0,
-        "stars": 100,
+        "stars": 0,
         "badges": 2
       },
       {
         "coins": 0,
-        "stars": 200,
-        "badges": 2
+        "stars": 0,
+        "badges": 5
       },
       {
         "coins": 0,
-        "stars": 300,
-        "badges": 2
+        "stars": 0,
+        "badges": 5
       },
       {
         "coins": 0,
-        "stars": 500,
-        "badges": 4
+        "stars": 0,
+        "badges": 10
       }
     ],
     "waiter": [
       {
         "coins": 0,
-        "stars": 300,
-        "badges": 0
+        "stars": 0,
+        "badges": 2
       },
       {
         "coins": 0,
-        "stars": 300,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 300,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 500,
+        "stars": 0,
         "badges": 5
+      },
+      {
+        "coins": 0,
+        "stars": 0,
+        "badges": 5
+      },
+      {
+        "coins": 0,
+        "stars": 0,
+        "badges": 10
       }
     ],
     "sushiStation": [
@@ -370,7 +370,7 @@
       },
       {
         "coins": 0,
-        "stars": 500,
+        "stars": 0,
         "badges": 25
       }
     ],
@@ -392,7 +392,7 @@
       },
       {
         "coins": 0,
-        "stars": 500,
+        "stars": 0,
         "badges": 5
       }
     ],
@@ -414,7 +414,7 @@
       },
       {
         "coins": 0,
-        "stars": 500,
+        "stars": 0,
         "badges": 5
       }
     ],
@@ -436,7 +436,7 @@
       },
       {
         "coins": 0,
-        "stars": 500,
+        "stars": 0,
         "badges": 60
       }
     ],
