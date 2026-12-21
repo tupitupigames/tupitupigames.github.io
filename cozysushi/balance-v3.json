@@ -7,7 +7,6 @@
     "bonusRefillPremiumChance": 0.50
   },
   "showSpeedUpButton": false,
-  "showIrasshaiButton": false,
   "showCombinedBoostButton": true,
   "patienceTapRestoreSeconds": 15,
   "speedPowerUp": {
@@ -253,13 +252,6 @@
     "rich:vip-embroidered": { "eatingSeconds": 2, "visitSeconds": [20, 35] },
     "rich:santa":           { "eatingSeconds": 2 }
   },
-  "patronPatience": {
-    "urgentRemainingSeconds": 15,
-    "zenGardenBonusSeconds": {
-      "floor": 2.5,
-      "pedestal": 5
-    }
-  },
   "upgrades": {
     "chef": [
       {
@@ -501,187 +493,133 @@
   },
   "ingredients": {
     "Salmon": {
-      "pricePerTenPortions": 15,
-      "makiPrice": 1.5,
-      "lowestOriginalRecipePrice": 1.5
+      "pricePerTenPortions": 15
     },
     "Tuna": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 1.0,
-      "lowestOriginalRecipePrice": 1.0
+      "pricePerTenPortions": 8
     },
     "SalmonBelly": {
-      "pricePerTenPortions": 15,
-      "makiPrice": 1.5,
-      "lowestOriginalRecipePrice": 1.5
+      "pricePerTenPortions": 15
     },
     "Ootoro": {
-      "pricePerTenPortions": 23,
-      "makiPrice": 2.75,
-      "lowestOriginalRecipePrice": 2.5
+      "pricePerTenPortions": 23
     },
     "Egg": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 0.5,
-      "lowestOriginalRecipePrice": 0.5
+      "pricePerTenPortions": 8
     },
     "Tobiko": {
-      "pricePerTenPortions": 15,
-      "makiPrice": 1.25,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "Ikura": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 1.0,
-      "lowestOriginalRecipePrice": 1.0
+      "pricePerTenPortions": 8
     },
     "Swordfish": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 1.0
+      "pricePerTenPortions": 8
     },
     "Ika": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 0.75,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "Shrimp": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "Uni": {
-      "pricePerTenPortions": 38,
-      "lowestOriginalRecipePrice": 4.5
+      "pricePerTenPortions": 38
     },
     "Unagi": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.5
+      "pricePerTenPortions": 23
     },
     "Yellowtail": {
-      "pricePerTenPortions": 38,
-      "lowestOriginalRecipePrice": 4.75
+      "pricePerTenPortions": 38
     },
     "Amberjack": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.25
+      "pricePerTenPortions": 23
     },
     "SeaBream": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "Mackerel": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "HorseMackerel": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "Sardine": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.0
+      "pricePerTenPortions": 15
     },
     "Bonito": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 2.0
+      "pricePerTenPortions": 15
     },
     "Octopus": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.25
+      "pricePerTenPortions": 15
     },
     "Scallop": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.5
+      "pricePerTenPortions": 23
     },
     "SurfClam": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.25
+      "pricePerTenPortions": 23
     },
     "ArkShell": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 2.0
+      "pricePerTenPortions": 15
     },
     "SweetShrimp": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.75
+      "pricePerTenPortions": 15
     },
     "SnowCrab": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 3.0
+      "pricePerTenPortions": 23
     },
     "Abalone": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.75
+      "pricePerTenPortions": 23
     },
     "Anago": {
-      "pricePerTenPortions": 23,
-      "lowestOriginalRecipePrice": 2.25
+      "pricePerTenPortions": 23
     },
     "Cucumber": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 0.5,
-      "lowestOriginalRecipePrice": 0.5
+      "pricePerTenPortions": 8
     },
     "Avocado": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "PickledDaikon": {
-      "pricePerTenPortions": 8,
-      "makiPrice": 0.5,
-      "lowestOriginalRecipePrice": 0.5
+      "pricePerTenPortions": 8
     },
     "Kampyo": {
-      "pricePerTenPortions": 38,
-      "lowestOriginalRecipePrice": 4.25
+      "pricePerTenPortions": 38
     },
     "Shiitake": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "Inari": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "Natto": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 1
+      "pricePerTenPortions": 8
     },
     "Wakame": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "Corn": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.5
+      "pricePerTenPortions": 8
     },
     "Lobster": {
-      "pricePerTenPortions": 30,
-      "lowestOriginalRecipePrice": 3.125
+      "pricePerTenPortions": 30
     },
     "SeaGrapes": {
-      "pricePerTenPortions": 15,
-      "lowestOriginalRecipePrice": 1.75
+      "pricePerTenPortions": 15
     },
     "SoftShellCrab": {
-      "pricePerTenPortions": 30,
-      "makiPrice": 3.25,
-      "lowestOriginalRecipePrice": 3.25
+      "pricePerTenPortions": 30
     },
     "Eggplant": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "KaniStick": {
-      "pricePerTenPortions": 8,
-      "lowestOriginalRecipePrice": 0.75
+      "pricePerTenPortions": 8
     },
     "Fugu": {
-      "pricePerTenPortions": 45,
-      "lowestOriginalRecipePrice": 5.5
+      "pricePerTenPortions": 45
     },
     "Rendang": {
-      "pricePerTenPortions": 45,
-      "lowestOriginalRecipePrice": 5.5
+      "pricePerTenPortions": 45
     }
   },
   "sushi": {
