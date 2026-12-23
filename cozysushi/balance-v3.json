@@ -347,6 +347,28 @@
     "sushiStation": [
       {
         "coins": 0,
+        "stars": 200,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 400,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 800,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 1200,
+        "badges": 0
+      }
+    ],
+    "washerStation": [
+      {
+        "coins": 0,
         "stars": 100,
         "badges": 0
       },
@@ -366,69 +388,47 @@
         "badges": 0
       }
     ],
-    "washerStation": [
-      {
-        "coins": 0,
-        "stars": 50,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 100,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 100,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 100,
-        "badges": 0
-      }
-    ],
     "plateStation": [
       {
         "coins": 0,
-        "stars": 50,
-        "badges": 0
-      },
-      {
-        "coins": 0,
         "stars": 100,
         "badges": 0
       },
       {
         "coins": 0,
-        "stars": 100,
+        "stars": 200,
         "badges": 0
       },
       {
         "coins": 0,
-        "stars": 100,
-        "badges": 0
-      }
-    ],
-    "drinkStation": [
-      {
-        "coins": 0,
-        "stars": 250,
+        "stars": 300,
         "badges": 0
       },
       {
         "coins": 0,
         "stars": 500,
         "badges": 0
-      },
+      }
+    ],
+    "drinkStation": [
       {
         "coins": 0,
-        "stars": 750,
+        "stars": 1000,
         "badges": 0
       },
       {
         "coins": 0,
-        "stars": 1000,
+        "stars": 2500,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 5000,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 7500,
         "badges": 0
       }
     ],
@@ -457,34 +457,51 @@
     "compactChiller": [
       {
         "coins": 0,
-        "stars": 100,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 200,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 300,
-        "badges": 0
-      },
-      {
-        "coins": 0,
         "stars": 500,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 1000,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 1500,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 2500,
         "badges": 0
       }
     ],
     "meatChiller": [
       {
         "coins": 0,
-        "stars": 200,
+        "stars": 500,
         "badges": 0
       },
       {
         "coins": 0,
-        "stars": 300,
+        "stars": 1000,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 1500,
+        "badges": 0
+      },
+      {
+        "coins": 0,
+        "stars": 2500,
+        "badges": 0
+      }
+    ],
+    "conveyor": [
+      {
+        "coins": 0,
+        "stars": 250,
         "badges": 0
       },
       {
@@ -494,29 +511,12 @@
       },
       {
         "coins": 0,
-        "stars": 700,
-        "badges": 0
-      }
-    ],
-    "conveyor": [
-      {
-        "coins": 0,
-        "stars": 25,
+        "stars": 1000,
         "badges": 0
       },
       {
         "coins": 0,
-        "stars": 50,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 100,
-        "badges": 0
-      },
-      {
-        "coins": 0,
-        "stars": 200,
+        "stars": 2000,
         "badges": 0
       }
     ],
