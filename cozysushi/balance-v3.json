@@ -204,9 +204,9 @@
   },
   "sushiUnlockCosts": {
     "Sashimi": { "mainIngredient": 5, "rice": 0, "seaweed": 0, "mirin": 0 },
-    "Nigiri": { "mainIngredient": 3, "rice": 5, "seaweed": 0, "mirin": 2 },
-    "Gunkan": { "mainIngredient": 2, "rice": 5, "seaweed": 2, "mirin": 1 },
-    "Maki": { "mainIngredient": 2, "rice": 5, "seaweed": 2, "mirin": 1 },
+    "Nigiri": { "mainIngredient": 4, "rice": 5, "seaweed": 0, "mirin": 3 },
+    "Gunkan": { "mainIngredient": 3, "rice": 7, "seaweed": 2, "mirin": 2 },
+    "Maki": { "mainIngredient": 3, "rice": 6, "seaweed": 2, "mirin": 2 },
     "variationGarnish": 2,
     "omakaseIngredient": 3
   },
@@ -699,32 +699,32 @@
       "EbonyRosewood": 25000
     },
     "conveyor": {
-      "Sakura": 5,
-      "Matcha": 10,
-      "Indigo": 20,
-      "Travertine": 40,
-      "ImperialBlack": 60
+      "Sakura": 100,
+      "Matcha": 250,
+      "Indigo": 500,
+      "Travertine": 1000,
+      "ImperialBlack": 2500
     },
     "plateStation": {
-      "Sakura": 25,
-      "Matcha": 50,
-      "Indigo": 100,
-      "Travertine": 200,
-      "ImperialBlack": 300
+      "Sakura": 250,
+      "Matcha": 500,
+      "Indigo": 1000,
+      "Travertine": 2000,
+      "ImperialBlack": 3000
     },
     "riceStation": {
-      "Sakura": 25,
-      "Matcha": 50,
-      "Indigo": 100,
-      "Travertine": 200,
-      "ImperialBlack": 300
+      "Sakura": 250,
+      "Matcha": 500,
+      "Indigo": 1000,
+      "Travertine": 2000,
+      "ImperialBlack": 3000
     },
     "sushiStation": {
-      "Sakura": 50,
-      "Matcha": 100,
-      "Indigo": 200,
-      "Travertine": 400,
-      "ImperialBlack": 600
+      "Sakura": 500,
+      "Matcha": 1000,
+      "Indigo": 2500,
+      "Travertine": 3500,
+      "ImperialBlack": 5000
     },
     "washerStation": {
       "Sakura": 250,
@@ -742,24 +742,24 @@
     },
     "meatChiller": {
       "Sakura": 2500,
-      "Matcha": 5000,
-      "Indigo": 10000,
-      "Travertine": 20000,
-      "ImperialBlack": 30000
+      "Matcha": 3500,
+      "Indigo": 5000,
+      "Travertine": 7500,
+      "ImperialBlack": 10000
     },
     "dessertStation": {
-      "Sakura": 5000,
-      "Matcha": 10000,
-      "Indigo": 20000,
-      "Travertine": 40000,
-      "ImperialBlack": 60000
+      "Sakura": 1000,
+      "Matcha": 2000,
+      "Indigo": 3000,
+      "Travertine": 4000,
+      "ImperialBlack": 5000
     },
     "appetizerStation": {
-      "Sakura": 7500,
-      "Matcha": 15000,
-      "Indigo": 30000,
-      "Travertine": 60000,
-      "ImperialBlack": 90000
+      "Sakura": 1000,
+      "Matcha": 2000,
+      "Indigo": 3000,
+      "Travertine": 4000,
+      "ImperialBlack": 5000
     },
     "omakaseStation": {
       "Sakura": 12500,
