@@ -268,19 +268,19 @@
   },
   "giftboxes": {
     "weights": {
-      "resources": 25,
+      "resources": 30,
       "unlockIngredients": 10,
       "staples": 15
     },
     "unlockIngredientWeights": {
-      "focus": 2,
-      "otherSushi": 1,
-      "upgrades": 1,
+      "focus": 4,
+      "otherSushi": 2,
+      "upgrades": 2,
       "garnishes": 1,
-      "kitchenMaterials": 1
+      "kitchenMaterials": 2
     },
     "focus": {
-      "ingredientCount": 2,
+      "ingredientCount": 3,
       "dropLimit": 7
     }
   },
