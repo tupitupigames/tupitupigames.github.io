@@ -1,0 +1,2098 @@
+{
+  "schemaVersion": 2,
+  "stockMatch": {
+    "openingPremiumChance": 0.50,
+    "normalRefillPremiumChance": 0.30,
+    "lateRefillPremiumChance": 1,
+    "bonusRefillPremiumChance": 0.50
+  },
+  "showSpeedUpButton": false,
+  "showCombinedBoostButton": true,
+  "patienceTapRestoreSeconds": 15,
+  "speedPowerUp": {
+    "multiplier": 5,
+    "durationSeconds": 120
+  },
+  "dailyMissionTargets": {
+    "PlatesWashed": [
+      [
+        200,
+        250,
+        300,
+        250
+      ],
+      [
+        2000,
+        2500,
+        3000,
+        2500
+      ],
+      [
+        2000,
+        3000,
+        5000,
+        3000
+      ]
+    ],
+    "PatronVisits": [
+      [
+        15,
+        25,
+        50,
+        25
+      ],
+      [
+        20,
+        25,
+        35,
+        25
+      ],
+      [
+        25,
+        35,
+        50,
+        35
+      ]
+    ],
+    "DecorationTriggers": [
+      [
+        50,
+        50,
+        75,
+        50
+      ],
+      [
+        75,
+        75,
+        125,
+        75
+      ],
+      [
+        100,
+        100,
+        150,
+        100
+      ]
+    ],
+    "SushiMade": [
+      [
+        25,
+        35,
+        50,
+        35
+      ],
+      [
+        50,
+        75,
+        100,
+        75
+      ],
+      [
+        50,
+        75,
+        100,
+        75
+      ]
+    ],
+    "QuickHappyDepartures": [
+      [
+        25,
+        50,
+        75,
+        50
+      ],
+      [
+        35,
+        75,
+        125,
+        75
+      ],
+      [
+        50,
+        75,
+        100,
+        75
+      ]
+    ],
+    "VipVisits": [
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2
+      ]
+    ],
+    "CoinsEarned": [
+      [
+        500,
+        1250,
+        2500,
+        1250
+      ],
+      [
+        750,
+        1750,
+        3500,
+        1750
+      ],
+      [
+        1000,
+        2500,
+        5000,
+        2500
+      ]
+    ],
+    "GroupPartiesSeated": [
+      [
+        10,
+        10,
+        15,
+        10
+      ],
+      [
+        15,
+        20,
+        25,
+        20
+      ],
+      [
+        30,
+        40,
+        50,
+        40
+      ]
+    ]
+  },
+  "patronSpawn": {
+    "intervalSeconds": 30,
+    "reductionN": 100.0,
+    "reductionPerDiscovery": 1.0,
+    "minimumReductionN": 1.0,
+    "startingChance": 0.30,
+    "missedRollMultiplier": 1.25,
+    "manualSushiServingOddsMultiplier": 0.75,
+    "manualSushiServingRollChance": 0,
+    "missedRollTableIncrement": 0.25,
+    "occupiedClockRate": 0.5
+  },
+  "santaSpawn": {
+    "giftboxesPerDay": 3,
+    "startMonth": 12,
+    "startDay": 1,
+    "endMonth": 12,
+    "endDay": 31
+  },
+  "patronFondness": {
+    "happyGainPercent": 1,
+    "minimumHappyGain": 0.01,
+    "angryLossPercent": 1.5,
+    "patienceSecondsPerHeart": 1,
+    "gainBelowHungerLeftPercent": 50,
+    "lossAtOrAboveHungerLeftPercent": 75
+  },
+  "sushiUnlockCosts": {
+    "Sashimi": { "mainIngredient": 5, "rice": 0, "seaweed": 0, "mirin": 0 },
+    "Nigiri": { "mainIngredient": 4, "rice": 5, "seaweed": 0, "mirin": 3 },
+    "Gunkan": { "mainIngredient": 3, "rice": 7, "seaweed": 2, "mirin": 2 },
+    "Maki": { "mainIngredient": 3, "rice": 6, "seaweed": 2, "mirin": 2 },
+    "variationGarnish": 2,
+    "omakaseIngredient": 3
+  },
+  "sushiUpgradeCosts": {
+    "Abalone": [5, 7, 9, 11],
+    "Amberjack": [5, 7, 9, 11],
+    "ArkShell": [5, 7, 9, 11],
+    "Avocado": [3, 5, 7, 9],
+    "BabyOctopus": [3, 5, 7, 9],
+    "Bonito": [5, 7, 9, 11],
+    "Caviar": [5, 7, 9, 11],
+    "Corn": [3, 5, 7, 9],
+    "Cucumber": [3, 5, 7, 9],
+    "Egg": [2, 3, 5, 7],
+    "Fugu": [9, 11, 13, 15],
+    "Ika": [3, 5, 7, 9],
+    "Ikura": [3, 5, 7, 9],
+    "Inari": [3, 5, 7, 9],
+    "KaniStick": [5, 7, 9, 11],
+    "Lobster": [7, 9, 11, 13],
+    "LotusRoot": [3, 5, 7, 9],
+    "Mackerel": [3, 5, 7, 9],
+    "Natto": [3, 5, 7, 9],
+    "Octopus": [3, 5, 7, 9],
+    "Ootoro": [7, 9, 11, 13],
+    "Rendang": [3, 5, 7, 9],
+    "Salmon": [2, 3, 5, 7],
+    "SalmonBelly": [3, 5, 7, 9],
+    "Scallop": [5, 7, 9, 11],
+    "SeaBream": [5, 7, 9, 11],
+    "Shiitake": [3, 5, 7, 9],
+    "Shrimp": [5, 7, 9, 11],
+    "SnowCrab": [7, 9, 11, 13],
+    "SoftShellCrab": [7, 9, 11, 13],
+    "SurfClam": [5, 7, 9, 11],
+    "SweetShrimp": [5, 7, 9, 11],
+    "Tobiko": [5, 7, 9, 11],
+    "Tuna": [2, 3, 5, 7],
+    "Unagi": [3, 5, 7, 9],
+    "Uni": [7, 9, 11, 13],
+    "Wagyu": [7, 9, 11, 13],
+    "Wakame": [2, 3, 5, 7]
+  },
+  "achievementMilestones": {
+    "SushiServed":            [50, 100, 250, 500, 1000, 2500, 4000, 5500, 7000, 8500, 11500, 14500, 17500, 20500, 23500, 26500, 29500, 32500, 35500, 38500, 43000, 47500, 52000, 56500, 61000, 65500, 70000, 74500, 79000, 83500, 89500, 95500, 101500, 107500, 113500, 119500, 125500, 131500, 137500, 143500, 151000, 158500, 166000, 173500, 181000, 188500, 196000, 203500, 211000, 218500, 227500, 236500, 245500, 254500, 263500, 272500, 281500, 290500, 299500, 308500, 319000, 329500, 340000, 350500, 361000, 371500, 382000, 392500, 403000, 413500, 425500, 437500, 449500, 461500, 473500, 485500, 497500, 509500, 521500, 533500, 547000, 560500, 574000, 587500, 601000, 614500, 628000, 641500, 655000, 668500, 683500, 698500, 713500, 728500, 743500, 758500, 773500, 788500, 803500, 818500],
+    "PremiumServed":          [25, 100, 500, 750, 1500, 5000, 8500, 12000, 15500, 19000, 26000, 33000, 40000, 47000, 54000, 61000, 68000, 75000, 82000, 89000, 99500, 110000, 120500, 131000, 141500, 152000, 162500, 173000, 183500, 194000, 208000, 222000, 236000, 250000, 264000, 278000, 292000, 306000, 320000, 334000, 351500, 369000, 386500, 404000, 421500, 439000, 456500, 474000, 491500, 509000, 530000, 551000, 572000, 593000, 614000, 635000, 656000, 677000, 698000, 719000, 743500, 768000, 792500, 817000, 841500, 866000, 890500, 915000, 939500, 964000, 992000, 1020000, 1048000, 1076000, 1104000, 1132000, 1160000, 1188000, 1216000, 1244000, 1275500, 1307000, 1338500, 1370000, 1401500, 1433000, 1464500, 1496000, 1527500, 1559000, 1594000, 1629000, 1664000, 1699000, 1734000, 1769000, 1804000, 1839000, 1874000, 1909000],
+    "PlatesWashed":           [100, 250, 500, 2000, 5000, 7500, 10000, 12500, 15000, 17500, 22500, 27500, 32500, 37500, 42500, 47500, 52500, 57500, 62500, 67500, 75000, 82500, 90000, 97500, 105000, 112500, 120000, 127500, 135000, 142500, 152500, 162500, 172500, 182500, 192500, 202500, 212500, 222500, 232500, 242500, 255000, 267500, 280000, 292500, 305000, 317500, 330000, 342500, 355000, 367500, 382500, 397500, 412500, 427500, 442500, 457500, 472500, 487500, 502500, 517500, 535000, 552500, 570000, 587500, 605000, 622500, 640000, 657500, 675000, 692500, 712500, 732500, 752500, 772500, 792500, 812500, 832500, 852500, 872500, 892500, 915000, 937500, 960000, 982500, 1005000, 1027500, 1050000, 1072500, 1095000, 1117500, 1142500, 1167500, 1192500, 1217500, 1242500, 1267500, 1292500, 1317500, 1342500, 1367500],
+    "VisitorsServed":         [25, 100, 500, 1000, 2500, 5000, 7500, 10000, 12500, 15000, 20000, 25000, 30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 72500, 80000, 87500, 95000, 102500, 110000, 117500, 125000, 132500, 140000, 150000, 160000, 170000, 180000, 190000, 200000, 210000, 220000, 230000, 240000, 252500, 265000, 277500, 290000, 302500, 315000, 327500, 340000, 352500, 365000, 380000, 395000, 410000, 425000, 440000, 455000, 470000, 485000, 500000, 515000, 532500, 550000, 567500, 585000, 602500, 620000, 637500, 655000, 672500, 690000, 710000, 730000, 750000, 770000, 790000, 810000, 830000, 850000, 870000, 890000, 912500, 935000, 957500, 980000, 1002500, 1025000, 1047500, 1070000, 1092500, 1115000, 1140000, 1165000, 1190000, 1215000, 1240000, 1265000, 1290000, 1315000, 1340000, 1365000],
+    "VipOrdersPlayed":        [1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, 160, 175, 190, 205, 220, 235, 250, 265, 280, 295, 310, 325, 340, 355, 370, 385, 400, 415, 430, 445, 460, 475, 490, 505, 520, 535, 550, 565, 580, 595, 610, 625, 640, 655, 670, 685, 700, 715, 730, 745, 760, 775, 790, 805, 820, 835, 850, 865, 880, 895, 910, 925, 940, 955, 970, 985, 1000, 1015, 1030, 1045, 1060, 1075, 1090, 1105, 1120, 1135, 1150, 1165, 1180, 1195, 1210, 1225, 1240, 1255, 1270, 1285, 1300, 1315, 1330, 1345],
+    "StockMatchPlayed":       [1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, 160, 175, 190, 205, 220, 235, 250, 265, 280, 295, 310, 325, 340, 355, 370, 385, 400, 415, 430, 445, 460, 475, 490, 505, 520, 535, 550, 565, 580, 595, 610, 625, 640, 655, 670, 685, 700, 715, 730, 745, 760, 775, 790, 805, 820, 835, 850, 865, 880, 895, 910, 925, 940, 955, 970, 985, 1000, 1015, 1030, 1045, 1060, 1075, 1090, 1105, 1120, 1135, 1150, 1165, 1180, 1195, 1210, 1225, 1240, 1255, 1270, 1285, 1300, 1315, 1330, 1345],
+    "DessertPackingPlayed":   [1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, 160, 175, 190, 205, 220, 235, 250, 265, 280, 295, 310, 325, 340, 355, 370, 385, 400, 415, 430, 445, 460, 475, 490, 505, 520, 535, 550, 565, 580, 595, 610, 625, 640, 655, 670, 685, 700, 715, 730, 745, 760, 775, 790, 805, 820, 835, 850, 865, 880, 895, 910, 925, 940, 955, 970, 985, 1000, 1015, 1030, 1045, 1060, 1075, 1090, 1105, 1120, 1135, 1150, 1165, 1180, 1195, 1210, 1225, 1240, 1255, 1270, 1285, 1300, 1315, 1330, 1345],
+    "SushiTypesUnlocked":     [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 85, 88, 91, 94, 97, 100, 103, 106, 109, 112, 115, 118, 121, 124, 127, 130, 133, 136, 139, 142, 145, 148, 151, 154, 157, 160, 163, 166, 169, 172, 176, 180, 184, 188, 192, 196, 200, 204, 208, 212, 216, 220, 224, 228, 232, 236, 240, 244, 248, 252],
+    "SushiServedByPlayer":    [10, 25, 75, 100, 150, 250, 350, 450, 550, 650, 850, 1050, 1250, 1450, 1650, 1850, 2050, 2250, 2450, 2650, 2950, 3250, 3550, 3850, 4150, 4450, 4750, 5050, 5350, 5650, 6050, 6450, 6850, 7250, 7650, 8050, 8450, 8850, 9250, 9650, 10150, 10650, 11150, 11650, 12150, 12650, 13150, 13650, 14150, 14650, 15250, 15850, 16450, 17050, 17650, 18250, 18850, 19450, 20050, 20650, 21350, 22050, 22750, 23450, 24150, 24850, 25550, 26250, 26950, 27650, 28450, 29250, 30050, 30850, 31650, 32450, 33250, 34050, 34850, 35650, 36550, 37450, 38350, 39250, 40150, 41050, 41950, 42850, 43750, 44650, 45650, 46650, 47650, 48650, 49650, 50650, 51650, 52650, 53650, 54650],
+    "BubblesTapped":          [10, 25, 75, 100, 150, 250, 350, 450, 550, 650, 850, 1050, 1250, 1450, 1650, 1850, 2050, 2250, 2450, 2650, 2950, 3250, 3550, 3850, 4150, 4450, 4750, 5050, 5350, 5650, 6050, 6450, 6850, 7250, 7650, 8050, 8450, 8850, 9250, 9650, 10150, 10650, 11150, 11650, 12150, 12650, 13150, 13650, 14150, 14650, 15250, 15850, 16450, 17050, 17650, 18250, 18850, 19450, 20050, 20650, 21350, 22050, 22750, 23450, 24150, 24850, 25550, 26250, 26950, 27650, 28450, 29250, 30050, 30850, 31650, 32450, 33250, 34050, 34850, 35650, 36550, 37450, 38350, 39250, 40150, 41050, 41950, 42850, 43750, 44650, 45650, 46650, 47650, 48650, 49650, 50650, 51650, 52650, 53650, 54650],
+    "PlatesClearedByPlayer":  [10, 25, 75, 100, 150, 250, 350, 450, 550, 650, 850, 1050, 1250, 1450, 1650, 1850, 2050, 2250, 2450, 2650, 2950, 3250, 3550, 3850, 4150, 4450, 4750, 5050, 5350, 5650, 6050, 6450, 6850, 7250, 7650, 8050, 8450, 8850, 9250, 9650, 10150, 10650, 11150, 11650, 12150, 12650, 13150, 13650, 14150, 14650, 15250, 15850, 16450, 17050, 17650, 18250, 18850, 19450, 20050, 20650, 21350, 22050, 22750, 23450, 24150, 24850, 25550, 26250, 26950, 27650, 28450, 29250, 30050, 30850, 31650, 32450, 33250, 34050, 34850, 35650, 36550, 37450, 38350, 39250, 40150, 41050, 41950, 42850, 43750, 44650, 45650, 46650, 47650, 48650, 49650, 50650, 51650, 52650, 53650, 54650],
+    "DrinksServed":           [50, 100, 250, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4500, 5500, 6500, 7500, 8500, 9500, 10500, 11500, 12500, 13500, 15000, 16500, 18000, 19500, 21000, 22500, 24000, 25500, 27000, 28500, 30500, 32500, 34500, 36500, 38500, 40500, 42500, 44500, 46500, 48500, 51000, 53500, 56000, 58500, 61000, 63500, 66000, 68500, 71000, 73500, 76500, 79500, 82500, 85500, 88500, 91500, 94500, 97500, 100500, 103500, 107000, 110500, 114000, 117500, 121000, 124500, 128000, 131500, 135000, 138500, 142500, 146500, 150500, 154500, 158500, 162500, 166500, 170500, 174500, 178500, 183000, 187500, 192000, 196500, 201000, 205500, 210000, 214500, 219000, 223500, 228500, 233500, 238500, 243500, 248500, 253500, 258500, 263500, 268500, 273500],
+    "DessertsServed":         [10, 50, 250, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4500, 5500, 6500, 7500, 8500, 9500, 10500, 11500, 12500, 13500, 15000, 16500, 18000, 19500, 21000, 22500, 24000, 25500, 27000, 28500, 30500, 32500, 34500, 36500, 38500, 40500, 42500, 44500, 46500, 48500, 51000, 53500, 56000, 58500, 61000, 63500, 66000, 68500, 71000, 73500, 76500, 79500, 82500, 85500, 88500, 91500, 94500, 97500, 100500, 103500, 107000, 110500, 114000, 117500, 121000, 124500, 128000, 131500, 135000, 138500, 142500, 146500, 150500, 154500, 158500, 162500, 166500, 170500, 174500, 178500, 183000, 187500, 192000, 196500, 201000, 205500, 210000, 214500, 219000, 223500, 228500, 233500, 238500, 243500, 248500, 253500, 258500, 263500, 268500, 273500],
+    "AppetizersServed":       [10, 50, 250, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4500, 5500, 6500, 7500, 8500, 9500, 10500, 11500, 12500, 13500, 15000, 16500, 18000, 19500, 21000, 22500, 24000, 25500, 27000, 28500, 30500, 32500, 34500, 36500, 38500, 40500, 42500, 44500, 46500, 48500, 51000, 53500, 56000, 58500, 61000, 63500, 66000, 68500, 71000, 73500, 76500, 79500, 82500, 85500, 88500, 91500, 94500, 97500, 100500, 103500, 107000, 110500, 114000, 117500, 121000, 124500, 128000, 131500, 135000, 138500, 142500, 146500, 150500, 154500, 158500, 162500, 166500, 170500, 174500, 178500, 183000, 187500, 192000, 196500, 201000, 205500, 210000, 214500, 219000, 223500, 228500, 233500, 238500, 243500, 248500, 253500, 258500, 263500, 268500, 273500]
+  },
+  "giftboxes": {
+    "weights": {
+      "resources": 25,
+      "unlockIngredients": 10,
+      "staples": 15
+    },
+    "unlockIngredientWeights": {
+      "focus": 2,
+      "otherSushi": 1,
+      "upgrades": 1,
+      "garnishes": 1,
+      "kitchenMaterials": 1
+    },
+    "focus": {
+      "ingredientCount": 2,
+      "dropLimit": 7
+    }
+  },
+  "patronOccupations": {
+    "apprentice-mechanic":  { "patience": 45, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "artist":               { "patience": 46, "hunger": [2, 3],  "eatingSeconds": 2 },
+    "barista":              { "patience": 47, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "cashier":              { "patience": 48, "hunger": [2, 3],  "eatingSeconds": 2 },
+    "cleaner":              { "patience": 49, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "delivery-rider":       { "patience": 48, "hunger": [2, 3],  "eatingSeconds": 2 },
+    "fitness-trainer":      { "patience": 47, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "gardener":             { "patience": 46, "hunger": [2, 3],  "eatingSeconds": 2 },
+    "library-assistant":    { "patience": 44, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "shop-assistant":       { "patience": 46, "hunger": [2, 3],  "eatingSeconds": 2 },
+    "student":              { "patience": 45, "hunger": [2, 4],  "eatingSeconds": 2 },
+    "accountant":           { "patience": 31, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "baker":                { "patience": 30, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "carpenter":            { "patience": 31, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "chef":                 { "patience": 30, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "doctor":               { "patience": 32, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "electrician":          { "patience": 33, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "firefighter":          { "patience": 30, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "florist":              { "patience": 33, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "graphic-designer":     { "patience": 31, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "journalist":           { "patience": 31, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "mechanic":             { "patience": 32, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "nurse":                { "patience": 31, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "office-worker":        { "patience": 32, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "photographer":         { "patience": 33, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "plumber":              { "patience": 35, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "police-officer":       { "patience": 31, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "software-developer":   { "patience": 32, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "street-musician":      { "patience": 31, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "teacher":              { "patience": 29, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "tour-guide":           { "patience": 31, "hunger": [4, 7],  "eatingSeconds": 2.5 },
+    "train-conductor":      { "patience": 30, "hunger": [4, 6],  "eatingSeconds": 2.5 },
+    "airline-pilot":        { "patience": 24, "hunger": [7, 9],  "eatingSeconds": 1.5 },
+    "executive":            { "patience": 23, "hunger": [7, 11], "eatingSeconds": 1.5 },
+    "investor":             { "patience": 26, "hunger": [7, 9],  "eatingSeconds": 1.5 },
+    "lawyer":               { "patience": 25, "hunger": [7, 11], "eatingSeconds": 1.5 },
+    "surgeon":              { "patience": 24, "hunger": [7, 9],  "eatingSeconds": 1.5 },
+    "snowman":              { "eatingSeconds": 3 },
+    "rich:rich-man":        { "eatingSeconds": 2, "visitSeconds": [20, 35] },
+    "rich:rich-woman":      { "eatingSeconds": 2, "visitSeconds": [25, 30] },
+    "rich:vip-fur":         { "eatingSeconds": 2, "visitSeconds": [20, 35] },
+    "rich:vip-kimono":      { "eatingSeconds": 2, "visitSeconds": [25, 30] },
+    "rich:vip-cape":        { "eatingSeconds": 2, "visitSeconds": [20, 35] },
+    "rich:vip-hat":         { "eatingSeconds": 2, "visitSeconds": [25, 30] },
+    "rich:vip-sari":        { "eatingSeconds": 2, "visitSeconds": [20, 35] },
+    "rich:vip-street":      { "eatingSeconds": 2, "visitSeconds": [25, 30] },
+    "rich:vip-embroidered": { "eatingSeconds": 2, "visitSeconds": [20, 35] },
+    "rich:santa":           { "eatingSeconds": 2 }
+  },
+  "upgrades": {
+    "restaurantExpansion": [
+      {
+        "coins": 100000,
+        "stars": 25000,
+        "badges": 0
+      },
+      {
+        "coins": 200000,
+        "stars": 50000,
+        "badges": 25
+      },
+      {
+        "coins": 250000,
+        "stars": 100000,
+        "badges": 50
+      },
+      {
+        "coins": 500000,
+        "stars": 200000,
+        "badges": 100
+      }
+    ]
+  },
+  "stationLevels": {
+    "sushiStation": [
+      { "doubleRewardPercent": 0 },
+      { "cost": { "stars": 200 }, "doubleRewardPercent": 2.5 },
+      { "cost": { "stars": 400 }, "doubleRewardPercent": 5 },
+      { "cost": { "stars": 800 }, "doubleRewardPercent": 7.5 },
+      { "cost": { "stars": 1200 }, "doubleRewardPercent": 10 }
+    ],
+    "washerStation": [
+      { "storedPlates": 20, "platesPerDelivery": 4 },
+      { "cost": { "stars": 100 }, "storedPlates": 25, "platesPerDelivery": 5 },
+      { "cost": { "stars": 200 }, "storedPlates": 30, "platesPerDelivery": 6 },
+      { "cost": { "stars": 300 }, "storedPlates": 40, "platesPerDelivery": 7 },
+      { "cost": { "stars": 500 }, "storedPlates": 50, "platesPerDelivery": 10 }
+    ],
+    "plateStation": [
+      { "cleanPlates": 50 },
+      { "cost": { "stars": 100 }, "cleanPlates": 55 },
+      { "cost": { "stars": 200 }, "cleanPlates": 60 },
+      { "cost": { "stars": 300 }, "cleanPlates": 75 },
+      { "cost": { "stars": 500 }, "cleanPlates": 100 }
+    ],
+    "drinkStation": [
+      { "drinksCarried": 1, "cupPriceCoins": 1 },
+      { "cost": { "stars": 1000 }, "drinksCarried": 1, "cupPriceCoins": 2 },
+      { "cost": { "stars": 2500 }, "drinksCarried": 2, "cupPriceCoins": 2 },
+      { "cost": { "stars": 5000 }, "drinksCarried": 3, "cupPriceCoins": 2 },
+      { "cost": { "stars": 7500 }, "drinksCarried": 5, "cupPriceCoins": 3 }
+    ],
+    "riceStation": [
+      { "ricePerSecond": 3 },
+      { "cost": { "stars": 100 }, "ricePerSecond": 3.6 },
+      { "cost": { "stars": 200 }, "ricePerSecond": 4.5 },
+      { "cost": { "stars": 300 }, "ricePerSecond": 5.25 },
+      { "cost": { "stars": 500 }, "ricePerSecond": 6 }
+    ],
+    "compactChiller": [
+      { "ingredientCapacity": 20, "refillSeconds": 1 },
+      { "cost": { "stars": 500 }, "ingredientCapacity": 25, "refillSeconds": 0.9 },
+      { "cost": { "stars": 1000 }, "ingredientCapacity": 30, "refillSeconds": 0.8 },
+      { "cost": { "stars": 1500 }, "ingredientCapacity": 35, "refillSeconds": 0.7 },
+      { "cost": { "stars": 2500 }, "ingredientCapacity": 40, "refillSeconds": 0.6 }
+    ],
+    "meatChiller": [
+      { "ingredientCapacity": 50, "refillSeconds": 1 },
+      { "cost": { "stars": 500 }, "ingredientCapacity": 60, "refillSeconds": 0.9 },
+      { "cost": { "stars": 1000 }, "ingredientCapacity": 70, "refillSeconds": 0.8 },
+      { "cost": { "stars": 1500 }, "ingredientCapacity": 80, "refillSeconds": 0.7 },
+      { "cost": { "stars": 2500 }, "ingredientCapacity": 100, "refillSeconds": 0.6 }
+    ],
+    "conveyor": [
+      { "speedBonusPercent": 0 },
+      { "cost": { "stars": 250 }, "speedBonusPercent": 10 },
+      { "cost": { "stars": 500 }, "speedBonusPercent": 20 },
+      { "cost": { "stars": 1000 }, "speedBonusPercent": 35 },
+      { "cost": { "stars": 2000 }, "speedBonusPercent": 50 }
+    ]
+  },
+  "staffLevels": {
+    "chef": [
+      { "ingredientSlots": 3, "prepSpeedMultiplier": 1, "omakaseBasePrepSeconds": 45 },
+      { "cost": { "badges": 5 }, "ingredientSlots": 4, "prepSpeedMultiplier": 1.5, "omakaseBasePrepSeconds": 43 },
+      { "cost": { "badges": 5 }, "ingredientSlots": 5, "prepSpeedMultiplier": 2, "omakaseBasePrepSeconds": 41 },
+      { "cost": { "badges": 5 }, "ingredientSlots": 7, "prepSpeedMultiplier": 2.5, "omakaseBasePrepSeconds": 39 },
+      { "cost": { "badges": 10 }, "ingredientSlots": 10, "prepSpeedMultiplier": 3, "omakaseBasePrepSeconds": 37 },
+      { "cost": { "badges": 25 }, "ingredientSlots": 10, "prepSpeedMultiplier": 4, "omakaseBasePrepSeconds": 35 },
+      { "cost": { "badges": 75 }, "ingredientSlots": 10, "prepSpeedMultiplier": 5, "omakaseBasePrepSeconds": 30 },
+      { "cost": { "badges": 150 }, "ingredientSlots": 10, "prepSpeedMultiplier": 6, "omakaseBasePrepSeconds": 25 },
+      { "cost": { "badges": 250 }, "ingredientSlots": 10, "prepSpeedMultiplier": 7, "omakaseBasePrepSeconds": 20 },
+      { "cost": { "badges": 250 }, "ingredientSlots": 10, "prepSpeedMultiplier": 8, "omakaseBasePrepSeconds": 15 }
+    ],
+    "washerWorker": [
+      { "washSpeedMultiplier": 1, "walkSpeedMultiplier": 1 },
+      { "cost": { "badges": 2 }, "washSpeedMultiplier": 1.25, "walkSpeedMultiplier": 1.25 },
+      { "cost": { "badges": 5 }, "washSpeedMultiplier": 1.5, "walkSpeedMultiplier": 1.5 },
+      { "cost": { "badges": 5 }, "washSpeedMultiplier": 2, "walkSpeedMultiplier": 1.75 },
+      { "cost": { "badges": 10 }, "washSpeedMultiplier": 3, "walkSpeedMultiplier": 2 }
+    ],
+    "waiter": [
+      { "walkSpeedMultiplier": 1 },
+      { "cost": { "badges": 2 }, "walkSpeedMultiplier": 1.25 },
+      { "cost": { "badges": 5 }, "walkSpeedMultiplier": 1.5 },
+      { "cost": { "badges": 5 }, "walkSpeedMultiplier": 1.75 },
+      { "cost": { "badges": 10 }, "walkSpeedMultiplier": 2 }
+    ]
+  },
+  "decorations": {
+    "bonsai": 32750,
+    "bamboo": 35500,
+    "ikebana": 58750,
+    "paper-lantern": 46250,
+    "maneki-neko": 100,
+    "daruma": 28500,
+    "tanuki": 94750,
+    "kokeshi": 62500,
+    "zen-garden": 88500,
+    "temari-ball": 31250,
+    "coin-tray": 29750,
+    "broom-rabbit": 68750,
+    "karakuri-doll": 103500,
+    "kimono-basket": 56500,
+    "lucky-owl": 28750,
+    "lotus-bowl": 39750,
+    "bronze-bell": 34500,
+    "andon-lantern": 26750,
+    "wave-sculpture": 38250,
+    "taiyaki-ornament": 36250,
+    "maple-bonsai": 41500,
+    "brush-scroll": 78250,
+    "plum-fan": 71500,
+    "puzzle-box": 86750,
+    "soroban": 44750,
+    "shiba-guardian": 126500,
+    "red-wind-chime": 147500,
+    "station-clock": 96750,
+    "mini-pagoda": 112500,
+    "jubako-box": 63750,
+    "white-orchid": 108500,
+    "balance-stones": 74250,
+    "origami-crane": 118750,
+    "golden-koi": 156250
+  },
+  "stylePrices": {
+    "floor": {
+      "RoseClayMatch": 5000,
+      "SmokyTaupe": 5000,
+      "LinenPinwheel": 5000,
+      "SmokedOak": 5000,
+      "CreamAndClayOctagon": 5000,
+      "HoneyOak": 5000,
+      "ChestnutHerringbone": 5000,
+      "SageBasketweave": 5000,
+      "IndigoBlossom": 5000,
+      "SakuraHexagon": 5000
+    },
+    "smallTable": {
+      "Persimmon": 500,
+      "ToastedOak": 1000,
+      "Chestnut": 2000,
+      "OakAndNavy": 4000,
+      "Travertine": 6000,
+      "EbonyRosewood": 10000
+    },
+    "fourSeatTable": {
+      "Persimmon": 750,
+      "ToastedOak": 1500,
+      "Chestnut": 3000,
+      "OakAndNavy": 6000,
+      "Travertine": 9000,
+      "EbonyRosewood": 15000
+    },
+    "sixSeatTable": {
+      "Persimmon": 1250,
+      "ToastedOak": 2500,
+      "Chestnut": 5000,
+      "OakAndNavy": 10000,
+      "Travertine": 15000,
+      "EbonyRosewood": 25000
+    },
+    "conveyor": {
+      "Sakura": 100,
+      "Matcha": 250,
+      "Indigo": 500,
+      "Travertine": 1000,
+      "ImperialBlack": 2500
+    },
+    "plateStation": {
+      "Sakura": 250,
+      "Matcha": 500,
+      "Indigo": 1000,
+      "Travertine": 2000,
+      "ImperialBlack": 3000
+    },
+    "riceStation": {
+      "Sakura": 250,
+      "Matcha": 500,
+      "Indigo": 1000,
+      "Travertine": 2000,
+      "ImperialBlack": 3000
+    },
+    "sushiStation": {
+      "Sakura": 500,
+      "Matcha": 1000,
+      "Indigo": 2500,
+      "Travertine": 3500,
+      "ImperialBlack": 5000
+    },
+    "washerStation": {
+      "Sakura": 250,
+      "Matcha": 500,
+      "Indigo": 1000,
+      "Travertine": 2000,
+      "ImperialBlack": 3000
+    },
+    "compactChiller": {
+      "Sakura": 1000,
+      "Matcha": 2000,
+      "Indigo": 4000,
+      "Travertine": 8000,
+      "ImperialBlack": 12000
+    },
+    "meatChiller": {
+      "Sakura": 2500,
+      "Matcha": 3500,
+      "Indigo": 5000,
+      "Travertine": 7500,
+      "ImperialBlack": 10000
+    },
+    "dessertStation": {
+      "Sakura": 1000,
+      "Matcha": 2000,
+      "Indigo": 3000,
+      "Travertine": 4000,
+      "ImperialBlack": 5000
+    },
+    "appetizerStation": {
+      "Sakura": 1000,
+      "Matcha": 2000,
+      "Indigo": 3000,
+      "Travertine": 4000,
+      "ImperialBlack": 5000
+    },
+    "omakaseStation": {
+      "Sakura": 12500,
+      "Matcha": 25000,
+      "Indigo": 50000,
+      "Travertine": 100000,
+      "ImperialBlack": 150000
+    },
+    "drinkStation": {
+      "Sakura": 2500,
+      "Matcha": 5000,
+      "Indigo": 10000,
+      "Travertine": 20000,
+      "ImperialBlack": 30000
+    },
+    "kitchen": {
+      "Sakura": 5000,
+      "Matcha": 10000,
+      "Indigo": 20000,
+      "Travertine": 40000,
+      "ImperialBlack": 60000
+    }
+  },
+  "ingredients": {
+    "Salmon": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "Tuna": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 2
+    },
+    "SalmonBelly": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "Ootoro": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 3
+    },
+    "Egg": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 0.5
+    },
+    "Tobiko": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.5
+    },
+    "Ikura": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1.5
+    },
+    "Swordfish": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Ika": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Shrimp": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.5
+    },
+    "Uni": {
+      "pricePerTenPortions": 38,
+      "baseSalePrice": 5
+    },
+    "Unagi": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 3
+    },
+    "Yellowtail": {
+      "pricePerTenPortions": 38,
+      "baseSalePrice": 5
+    },
+    "Amberjack": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 2.5
+    },
+    "SeaBream": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.5
+    },
+    "Mackerel": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.5
+    },
+    "HorseMackerel": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "Sardine": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.5
+    },
+    "Bonito": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "Octopus": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2
+    },
+    "Scallop": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 3
+    },
+    "SurfClam": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 2.5
+    },
+    "ArkShell": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "SweetShrimp": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 2.5
+    },
+    "SnowCrab": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 3.5
+    },
+    "Abalone": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 3.5
+    },
+    "Anago": {
+      "pricePerTenPortions": 23,
+      "baseSalePrice": 2.25
+    },
+    "Cucumber": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 0.5
+    },
+    "Avocado": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "PickledDaikon": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 0.5
+    },
+    "Kampyo": {
+      "pricePerTenPortions": 38,
+      "baseSalePrice": 4.5
+    },
+    "Shiitake": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Inari": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Natto": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Wakame": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Corn": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 0.5
+    },
+    "Lobster": {
+      "pricePerTenPortions": 30,
+      "baseSalePrice": 3.5
+    },
+    "SeaGrapes": {
+      "pricePerTenPortions": 15,
+      "baseSalePrice": 1.75
+    },
+    "SoftShellCrab": {
+      "pricePerTenPortions": 30,
+      "baseSalePrice": 4
+    },
+    "Eggplant": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 0.75
+    },
+    "KaniStick": {
+      "pricePerTenPortions": 8,
+      "baseSalePrice": 1
+    },
+    "Fugu": {
+      "pricePerTenPortions": 45,
+      "baseSalePrice": 5.5
+    },
+    "Rendang": {
+      "pricePerTenPortions": 45,
+      "baseSalePrice": 5.5
+    }
+  },
+  "recipeStars": {
+    "sushi": 0,
+    "variation": 1,
+    "omakase": 0
+  },
+  "sushi": {
+    "sushi:28:3": {
+      "name": "Avocado gunkan",
+      "baseStars": 0
+    },
+    "sushi:27:3": {
+      "name": "Cucumber gunkan",
+      "baseStars": 0
+    },
+    "sushi:4:3": {
+      "name": "Tamago gunkan",
+      "baseStars": 0
+    },
+    "sushi:41:3": {
+      "name": "Fugu gunkan",
+      "baseStars": 0
+    },
+    "sushi:8:3": {
+      "name": "Ika gunkan",
+      "baseStars": 0
+    },
+    "sushi:32:3": {
+      "name": "Inari gunkan",
+      "baseStars": 0
+    },
+    "sushi:3:3": {
+      "name": "Ootoro gunkan",
+      "baseStars": 0
+    },
+    "sushi:0:3": {
+      "name": "Salmon gunkan",
+      "baseStars": 0
+    },
+    "sushi:2:3": {
+      "name": "Salmon belly gunkan",
+      "baseStars": 0
+    },
+    "sushi:31:3": {
+      "name": "Shiitake gunkan",
+      "baseStars": 0
+    },
+    "sushi:38:3": {
+      "name": "Soft-shell crab gunkan",
+      "baseStars": 0
+    },
+    "sushi:1:3": {
+      "name": "Tuna gunkan",
+      "baseStars": 0
+    },
+    "sushi:6:0": {
+      "name": "Ikura nigiri",
+      "baseStars": 0
+    },
+    "sushi:5:0": {
+      "name": "Tobiko nigiri",
+      "baseStars": 0
+    },
+    "sushi:27:2": {
+      "name": "Cucumber sashimi",
+      "baseStars": 0
+    },
+    "sushi:6:2": {
+      "name": "Ikura sashimi",
+      "baseStars": 0
+    },
+    "sushi:5:2": {
+      "name": "Tobiko sashimi",
+      "baseStars": 0
+    },
+    "sushi:35:0": {
+      "name": "Corn nigiri",
+      "baseStars": 0
+    },
+    "sushi:27:0": {
+      "name": "Cucumber nigiri",
+      "baseStars": 0
+    },
+    "sushi:41:0": {
+      "name": "Fugu nigiri",
+      "baseStars": 0
+    },
+    "sushi:33:0": {
+      "name": "Natto nigiri",
+      "baseStars": 0
+    },
+    "sushi:38:0": {
+      "name": "Soft-shell crab nigiri",
+      "baseStars": 0
+    },
+    "sushi:34:0": {
+      "name": "Wakame nigiri",
+      "baseStars": 0
+    },
+    "sushi:0:0": {
+      "name": "Salmon nigiri",
+      "baseStars": 0
+    },
+    "sushi:0:1": {
+      "name": "Salmon maki",
+      "baseStars": 0
+    },
+    "sushi:0:2": {
+      "name": "Salmon sashimi",
+      "baseStars": 0
+    },
+    "sushi:10:2": {
+      "name": "Uni sashimi",
+      "baseStars": 0
+    },
+    "sushi:10:3": {
+      "name": "Uni gunkan",
+      "baseStars": 0
+    },
+    "sushi:11:0": {
+      "name": "Unagi nigiri",
+      "baseStars": 0
+    },
+    "sushi:11:2": {
+      "name": "Unagi sashimi",
+      "baseStars": 0
+    },
+    "sushi:12:0": {
+      "name": "Caviar nigiri",
+      "baseStars": 0
+    },
+    "sushi:12:2": {
+      "name": "Caviar sashimi",
+      "baseStars": 0
+    },
+    "sushi:13:0": {
+      "name": "Amberjack nigiri",
+      "baseStars": 0
+    },
+    "sushi:13:2": {
+      "name": "Amberjack sashimi",
+      "baseStars": 0
+    },
+    "sushi:14:0": {
+      "name": "Sea bream nigiri",
+      "baseStars": 0
+    },
+    "sushi:14:2": {
+      "name": "Sea bream sashimi",
+      "baseStars": 0
+    },
+    "sushi:15:0": {
+      "name": "Mackerel nigiri",
+      "baseStars": 0
+    },
+    "sushi:15:2": {
+      "name": "Mackerel sashimi",
+      "baseStars": 0
+    },
+    "sushi:17:2": {
+      "name": "Baby octopus sashimi",
+      "baseStars": 0
+    },
+    "sushi:17:3": {
+      "name": "Baby octopus gunkan",
+      "baseStars": 0
+    },
+    "sushi:18:0": {
+      "name": "Bonito nigiri",
+      "baseStars": 0
+    },
+    "sushi:18:2": {
+      "name": "Bonito sashimi",
+      "baseStars": 0
+    },
+    "sushi:19:0": {
+      "name": "Octopus nigiri",
+      "baseStars": 0
+    },
+    "sushi:19:2": {
+      "name": "Octopus sashimi",
+      "baseStars": 0
+    },
+    "sushi:1:0": {
+      "name": "Tuna nigiri",
+      "baseStars": 0
+    },
+    "sushi:1:1": {
+      "name": "Tuna maki",
+      "baseStars": 0
+    },
+    "sushi:1:2": {
+      "name": "Tuna sashimi",
+      "baseStars": 0
+    },
+    "sushi:20:0": {
+      "name": "Scallop nigiri",
+      "baseStars": 0
+    },
+    "sushi:20:2": {
+      "name": "Scallop sashimi",
+      "baseStars": 0
+    },
+    "sushi:21:0": {
+      "name": "Surf clam nigiri",
+      "baseStars": 0
+    },
+    "sushi:21:2": {
+      "name": "Surf clam sashimi",
+      "baseStars": 0
+    },
+    "sushi:22:0": {
+      "name": "Ark shell nigiri",
+      "baseStars": 0
+    },
+    "sushi:22:2": {
+      "name": "Ark shell sashimi",
+      "baseStars": 0
+    },
+    "sushi:23:0": {
+      "name": "Sweet shrimp nigiri",
+      "baseStars": 0
+    },
+    "sushi:23:2": {
+      "name": "Sweet shrimp sashimi",
+      "baseStars": 0
+    },
+    "sushi:24:0": {
+      "name": "Snow crab nigiri",
+      "baseStars": 0
+    },
+    "sushi:24:2": {
+      "name": "Snow crab sashimi",
+      "baseStars": 0
+    },
+    "sushi:25:0": {
+      "name": "Abalone nigiri",
+      "baseStars": 0
+    },
+    "sushi:25:2": {
+      "name": "Abalone sashimi",
+      "baseStars": 0
+    },
+    "sushi:27:1": {
+      "name": "Cucumber maki",
+      "baseStars": 0
+    },
+    "sushi:28:0": {
+      "name": "Avocado nigiri",
+      "baseStars": 0
+    },
+    "sushi:2:0": {
+      "name": "Salmon belly nigiri",
+      "baseStars": 0
+    },
+    "sushi:2:1": {
+      "name": "Salmon belly maki",
+      "baseStars": 0
+    },
+    "sushi:2:2": {
+      "name": "Salmon belly sashimi",
+      "baseStars": 0
+    },
+    "sushi:30:0": {
+      "name": "Wagyu nigiri",
+      "baseStars": 0
+    },
+    "sushi:30:3": {
+      "name": "Wagyu gunkan",
+      "baseStars": 0
+    },
+    "sushi:31:0": {
+      "name": "Shiitake nigiri",
+      "baseStars": 0
+    },
+    "sushi:32:0": {
+      "name": "Inari nigiri",
+      "baseStars": 0
+    },
+    "sushi:33:3": {
+      "name": "Natto gunkan",
+      "baseStars": 0
+    },
+    "sushi:34:3": {
+      "name": "Wakame gunkan",
+      "baseStars": 0
+    },
+    "sushi:35:3": {
+      "name": "Corn gunkan",
+      "baseStars": 0
+    },
+    "sushi:36:0": {
+      "name": "Lobster nigiri",
+      "baseStars": 0
+    },
+    "sushi:36:2": {
+      "name": "Lobster sashimi",
+      "baseStars": 0
+    },
+    "sushi:36:3": {
+      "name": "Lobster gunkan",
+      "baseStars": 0
+    },
+    "sushi:38:1": {
+      "name": "Soft-shell crab maki",
+      "baseStars": 0
+    },
+    "sushi:38:2": {
+      "name": "Soft-shell crab sashimi",
+      "baseStars": 0
+    },
+    "sushi:3:0": {
+      "name": "Ootoro nigiri",
+      "baseStars": 0
+    },
+    "sushi:3:1": {
+      "name": "Ootoro maki",
+      "baseStars": 0
+    },
+    "sushi:3:2": {
+      "name": "Ootoro sashimi",
+      "baseStars": 0
+    },
+    "sushi:40:0": {
+      "name": "Kani stick nigiri",
+      "baseStars": 0
+    },
+    "sushi:40:2": {
+      "name": "Kani stick sashimi",
+      "baseStars": 0
+    },
+    "sushi:40:3": {
+      "name": "Kani stick gunkan",
+      "baseStars": 0
+    },
+    "sushi:41:2": {
+      "name": "Fugu sashimi",
+      "baseStars": 0
+    },
+    "sushi:4:0": {
+      "name": "Tamago nigiri",
+      "baseStars": 0
+    },
+    "sushi:4:1": {
+      "name": "Tamago maki",
+      "baseStars": 0
+    },
+    "sushi:4:2": {
+      "name": "Tamago sashimi",
+      "baseStars": 0
+    },
+    "sushi:5:1": {
+      "name": "Tobiko maki",
+      "baseStars": 0
+    },
+    "sushi:5:3": {
+      "name": "Tobiko gunkan",
+      "baseStars": 0
+    },
+    "sushi:6:1": {
+      "name": "Ikura maki",
+      "baseStars": 0
+    },
+    "sushi:6:3": {
+      "name": "Ikura gunkan",
+      "baseStars": 0
+    },
+    "sushi:7:0": {
+      "name": "Lotus root nigiri",
+      "baseStars": 0
+    },
+    "sushi:7:2": {
+      "name": "Lotus root sashimi",
+      "baseStars": 0
+    },
+    "sushi:8:0": {
+      "name": "Ika nigiri",
+      "baseStars": 0
+    },
+    "sushi:8:1": {
+      "name": "Ika maki",
+      "baseStars": 0
+    },
+    "sushi:8:2": {
+      "name": "Ika sashimi",
+      "baseStars": 0
+    },
+    "sushi:9:0": {
+      "name": "Shrimp nigiri",
+      "baseStars": 0
+    },
+    "sushi:9:2": {
+      "name": "Shrimp sashimi",
+      "baseStars": 0
+    }
+  },
+  "omakase": {
+    "omakase:GiantShrimpOmakase": {
+      "name": "Giant Shrimp Omakase",
+      "baseStars": 0
+    },
+    "omakase:KoiOmakase": {
+      "name": "Koi Omakase",
+      "baseStars": 0
+    },
+    "omakase:LotusOmakase": {
+      "name": "Lotus Omakase",
+      "baseStars": 0
+    },
+    "omakase:MoonlitCurrentOmakase": {
+      "name": "Moonlit Current Omakase",
+      "baseStars": 0
+    },
+    "omakase:PearlSpiralOmakase": {
+      "name": "Pearl Spiral Omakase",
+      "baseStars": 0
+    },
+    "omakase:RubyFanOmakase": {
+      "name": "Ruby Fan Omakase",
+      "baseStars": 0
+    }
+  },
+  "sushiVariants": {
+    "sushi-variation:364": {
+      "name": "Fugu Scallion gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:365": {
+      "name": "Inari Teriyaki gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:366": {
+      "name": "Inari Miso Glaze gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:367": {
+      "name": "Lobster Ponzu gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:368": {
+      "name": "Shiitake Tempura Crunch gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:369": {
+      "name": "Shiitake Chili gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:370": {
+      "name": "Uni Chili gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:349": {
+      "name": "Ark shell Yuzu sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:350": {
+      "name": "Ark shell Teriyaki sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:351": {
+      "name": "Bonito Mayo sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:352": {
+      "name": "Fugu Pickled Red Onion sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:353": {
+      "name": "Fugu Ponzu sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:354": {
+      "name": "Lobster Yuzu sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:355": {
+      "name": "Surf clam Cheese sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:356": {
+      "name": "Surf clam Mayo sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:357": {
+      "name": "Sweet shrimp Teriyaki sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:358": {
+      "name": "Sweet shrimp Chili sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:359": {
+      "name": "Unagi Yuzu sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:360": {
+      "name": "Uni Ponzu sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:361": {
+      "name": "Uni Mayo sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:337": {
+      "name": "Ark shell Ponzu nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:338": {
+      "name": "Fugu Yuzu nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:339": {
+      "name": "Fugu Cheese nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:340": {
+      "name": "Inari Tempura Crunch nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:341": {
+      "name": "Kani stick Mayo nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:342": {
+      "name": "Lobster Garlic Chips nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:343": {
+      "name": "Shiitake Miso Glaze nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:344": {
+      "name": "Snow crab Garlic Chips nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:345": {
+      "name": "Soft-shell crab Tempura Crunch nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:346": {
+      "name": "Surf clam Miso Glaze nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:347": {
+      "name": "Sweet shrimp Miso Glaze nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:348": {
+      "name": "Unagi Scallion nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:328": {
+      "name": "Abalone Garlic Chips sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:329": {
+      "name": "Abalone Scallion sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:330": {
+      "name": "Snow crab Pickled Red Onion sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:331": {
+      "name": "Snow crab Scallion sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:332": {
+      "name": "Lotus root Pickled Red Onion sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:333": {
+      "name": "Lotus root Garlic Chips sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:334": {
+      "name": "Unagi Cheese sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:148": {
+      "name": "Salmon Onion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:149": {
+      "name": "Salmon Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:150": {
+      "name": "Salmon Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:151": {
+      "name": "Tuna Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:152": {
+      "name": "Tuna Scallion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:153": {
+      "name": "Salmon belly Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:154": {
+      "name": "Ootoro Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:155": {
+      "name": "Tamago Mayo Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:156": {
+      "name": "Tamago Scallion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:157": {
+      "name": "Shrimp Mayo Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:158": {
+      "name": "Unagi Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:159": {
+      "name": "Ika Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:160": {
+      "name": "Lotus root Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:161": {
+      "name": "Mackerel Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:162": {
+      "name": "Bonito Scallion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:163": {
+      "name": "Octopus Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:164": {
+      "name": "Scallop Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:165": {
+      "name": "Avocado Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:166": {
+      "name": "Shiitake Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:167": {
+      "name": "Inari Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:168": {
+      "name": "Salmon Cheese Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:169": {
+      "name": "Salmon Avocado Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:170": {
+      "name": "Salmon Scallion Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:171": {
+      "name": "Tuna Chili Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:172": {
+      "name": "Tuna Mayo Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:173": {
+      "name": "Tuna Cucumber Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:174": {
+      "name": "Salmon belly Chili Mayo Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:175": {
+      "name": "Ootoro Scallion Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:176": {
+      "name": "Tamago Cheese Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:177": {
+      "name": "Tamago Mayo Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:178": {
+      "name": "Ika Rice Crackers Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:179": {
+      "name": "Ikura Cucumber Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:180": {
+      "name": "Tobiko Mayo Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:181": {
+      "name": "Cucumber Garlic Chips Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:182": {
+      "name": "Avocado Chili Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:183": {
+      "name": "Avocado Mayo Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:184": {
+      "name": "Corn Chili Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:185": {
+      "name": "Corn Cheese Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:186": {
+      "name": "Corn Mayo Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:187": {
+      "name": "Wakame Garlic Chips Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:188": {
+      "name": "Wakame Cheese Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:189": {
+      "name": "Natto Scallion Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:190": {
+      "name": "Natto Mayo Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:191": {
+      "name": "Ikura Mayo Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:192": {
+      "name": "Tobiko Chili Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:193": {
+      "name": "Uni Yuzu Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:194": {
+      "name": "Salmon Yuzu Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:195": {
+      "name": "Tuna Garlic Chips Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:196": {
+      "name": "Caviar Tempura Crunch Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:197": {
+      "name": "Sea bream Ponzu Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:198": {
+      "name": "Salmon Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:199": {
+      "name": "Salmon Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:200": {
+      "name": "Salmon Avocado Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:201": {
+      "name": "Tuna Chili Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:202": {
+      "name": "Tuna Wasabi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:203": {
+      "name": "Tuna Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:204": {
+      "name": "Salmon belly Onion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:205": {
+      "name": "Salmon belly Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:206": {
+      "name": "Ootoro Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:207": {
+      "name": "Ootoro Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:208": {
+      "name": "Tamago Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:209": {
+      "name": "Tamago Crispy Shallots Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:210": {
+      "name": "Shrimp Tempura Crunch Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:211": {
+      "name": "Shrimp Scallion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:212": {
+      "name": "Shrimp Chili Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:213": {
+      "name": "Lotus root Tempura Crunch Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:214": {
+      "name": "Ika Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:215": {
+      "name": "Ika Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:216": {
+      "name": "Caviar Scallion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:217": {
+      "name": "Caviar Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:218": {
+      "name": "Amberjack Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:219": {
+      "name": "Amberjack Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:220": {
+      "name": "Sea bream Pickled Red Onion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:221": {
+      "name": "Sea bream Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:222": {
+      "name": "Mackerel Pickled Red Onion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:223": {
+      "name": "Mackerel Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:224": {
+      "name": "Abalone Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:225": {
+      "name": "Abalone Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:226": {
+      "name": "Baby octopus Mayo Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:227": {
+      "name": "Baby octopus Cheese Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:228": {
+      "name": "Bonito Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:229": {
+      "name": "Bonito Chili Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:230": {
+      "name": "Octopus Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:231": {
+      "name": "Octopus Teriyaki Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:232": {
+      "name": "Scallop Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:233": {
+      "name": "Scallop Tempura Crunch Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:234": {
+      "name": "Surf clam Ponzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:235": {
+      "name": "Ark shell Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:236": {
+      "name": "Sweet shrimp Yuzu Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:237": {
+      "name": "Snow crab Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:238": {
+      "name": "Salmon Tempura Crunch Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:239": {
+      "name": "Salmon Kimchi Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:240": {
+      "name": "Salmon Teriyaki Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:241": {
+      "name": "Tuna Pickled Radish Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:242": {
+      "name": "Tuna Crispy Shallots Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:243": {
+      "name": "Tuna Jalapeno Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:244": {
+      "name": "Salmon belly Avocado Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:245": {
+      "name": "Salmon belly Red Pepper Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:246": {
+      "name": "Ootoro Sweet Chili Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:247": {
+      "name": "Ootoro Roasted Tomato Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:248": {
+      "name": "Tamago Roasted Tomato Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:249": {
+      "name": "Tamago Teriyaki Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:250": {
+      "name": "Tamago Carrot Ribbons Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:251": {
+      "name": "Ika Ginger Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:252": {
+      "name": "Ika Jalapeno Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:253": {
+      "name": "Ika Mushroom Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:254": {
+      "name": "Ikura Mushroom Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:255": {
+      "name": "Ikura Tempura Crunch Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:256": {
+      "name": "Ootoro Wasabi Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:257": {
+      "name": "Cucumber Pickled Red Onion Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:258": {
+      "name": "Tobiko Red Pepper Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:259": {
+      "name": "Tobiko Rice Crackers Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:260": {
+      "name": "Tobiko Chili Mayo Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:261": {
+      "name": "Ikura Edamame Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:262": {
+      "name": "Ika Sweet Chili Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:263": {
+      "name": "Salmon belly Mushroom Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:264": {
+      "name": "Cucumber Teriyaki Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:265": {
+      "name": "Cucumber Jalapeno Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:266": {
+      "name": "Avocado Pickled Red Onion Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:267": {
+      "name": "Avocado Rice Crackers Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:268": {
+      "name": "Corn Carrot Ribbons Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:269": {
+      "name": "Corn Tempura Crunch Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:270": {
+      "name": "Wakame Tempura Crunch Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:271": {
+      "name": "Wakame Teriyaki Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:272": {
+      "name": "Natto Miso Glaze Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:273": {
+      "name": "Natto Pickled Red Onion Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:274": {
+      "name": "Ikura Pickled Red Onion Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:275": {
+      "name": "Ikura Rice Crackers Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:276": {
+      "name": "Tobiko Carrot Ribbons Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:277": {
+      "name": "Tobiko Teriyaki Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:278": {
+      "name": "Salmon Pickled Red Onion Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:279": {
+      "name": "Salmon Teriyaki Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:280": {
+      "name": "Tuna Chili Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:281": {
+      "name": "Tuna Edamame Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:282": {
+      "name": "Ootoro Pickled Red Onion Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:283": {
+      "name": "Ootoro Mushroom Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:284": {
+      "name": "Salmon belly Kimchi Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:285": {
+      "name": "Salmon belly Tempura Crunch Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:286": {
+      "name": "Caviar Yuzu Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:287": {
+      "name": "Caviar Red Pepper Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:288": {
+      "name": "Amberjack Pickled Red Onion Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:289": {
+      "name": "Amberjack Chili Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:290": {
+      "name": "Sea bream Teriyaki Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:291": {
+      "name": "Sea bream Crispy Shallots Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:292": {
+      "name": "Mackerel Kimchi Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:293": {
+      "name": "Mackerel Pickled Red Onion Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:294": {
+      "name": "Octopus Tempura Crunch Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:295": {
+      "name": "Octopus Red Pepper Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:296": {
+      "name": "Scallop Miso Glaze Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:297": {
+      "name": "Scallop Butter Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:298": {
+      "name": "Salmon Truffle Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:299": {
+      "name": "Scallop Truffle Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:300": {
+      "name": "Ootoro Truffle Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:301": {
+      "name": "Avocado Truffle Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:302": {
+      "name": "Salmon belly Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:303": {
+      "name": "Ootoro Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:304": {
+      "name": "Scallop Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:305": {
+      "name": "Caviar Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:306": {
+      "name": "Salmon Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:307": {
+      "name": "Tuna Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:308": {
+      "name": "Shrimp Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:309": {
+      "name": "Ika Aburi Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:310": {
+      "name": "Wagyu Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:311": {
+      "name": "Wagyu Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:312": {
+      "name": "Wagyu Scallion Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:313": {
+      "name": "Wagyu Chili Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:314": {
+      "name": "Baby octopus Yuzu Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:315": {
+      "name": "Baby octopus Miso Glaze Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:320": {
+      "name": "Soft-shell crab Chili Maki",
+      "baseStars": 1
+    },
+    "sushi-variation:371": {
+      "name": "Avocado Mayo Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:372": {
+      "name": "Corn Cheese Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:373": {
+      "name": "Cucumber Garlic Chips Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:374": {
+      "name": "Cucumber Teriyaki Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:375": {
+      "name": "Tamago Teriyaki Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:376": {
+      "name": "Ika Cheese Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:377": {
+      "name": "Ika Teriyaki Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:378": {
+      "name": "Ikura Mayo Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:379": {
+      "name": "Kani stick Chili Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:380": {
+      "name": "Kani stick Ponzu Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:381": {
+      "name": "Natto Miso Glaze Nigiri",
+      "baseStars": 1
+    },
+    "sushi-variation:382": {
+      "name": "Salmon belly Garlic Chips Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:383": {
+      "name": "Shrimp Chili Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:384": {
+      "name": "Soft-shell crab Scallion Gunkan",
+      "baseStars": 1
+    },
+    "sushi-variation:385": {
+      "name": "Tobiko Teriyaki Sashimi",
+      "baseStars": 1
+    },
+    "sushi-variation:386": {
+      "name": "Wakame Tempura Crunch Nigiri",
+      "baseStars": 1
+    }
+  }
+}
