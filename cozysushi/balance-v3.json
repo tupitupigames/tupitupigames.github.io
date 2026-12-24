@@ -625,6 +625,50 @@
       }
     ]
   },
+  "stationStats": {
+    "sushiStation": {
+      "doubleRewardPercent": [0, 5, 10, 15, 20]
+    },
+    "washerStation": {
+      "storedPlates": [20, 25, 30, 40, 50],
+      "platesPerDelivery": [4, 5, 6, 7, 10]
+    },
+    "plateStation": {
+      "cleanPlates": [50, 55, 60, 75, 100]
+    },
+    "drinkStation": {
+      "drinksCarried": [1, 1, 2, 3, 5],
+      "cupPriceCoins": [1, 2, 2, 2, 3]
+    },
+    "riceStation": {
+      "ricePerSecond": [3, 3.6, 4.5, 5.25, 6]
+    },
+    "compactChiller": {
+      "ingredientCapacity": [20, 25, 30, 35, 40],
+      "refillSeconds": [1, 0.9, 0.8, 0.7, 0.6]
+    },
+    "meatChiller": {
+      "ingredientCapacity": [50, 60, 70, 80, 100],
+      "refillSeconds": [1, 0.9, 0.8, 0.7, 0.6]
+    },
+    "conveyor": {
+      "speedBonusPercent": [0, 10, 20, 35, 50]
+    }
+  },
+  "staffStats": {
+    "chef": {
+      "ingredientSlots": [3, 4, 5, 7, 10, 10, 10, 10, 10, 10],
+      "prepSpeedMultiplier": [1, 1.2, 1.5, 1.75, 2, 2.5, 3, 3.5, 4, 5],
+      "omakaseBasePrepSeconds": [45, 43.875, 42.75, 41.625, 40.5, 40.5, 40.5, 40.5, 40.5, 40.5]
+    },
+    "washerWorker": {
+      "washSpeedMultiplier": [1, 1.25, 1.5, 2, 3],
+      "walkSpeedMultiplier": [1, 1.1, 1.25, 1.5, 1.8]
+    },
+    "waiter": {
+      "walkSpeedMultiplier": [0.75, 0.85, 0.95, 1.1, 1.5]
+    }
+  },
   "decorations": {
     "bonsai": 32750,
     "bamboo": 35500,
