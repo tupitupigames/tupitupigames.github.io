@@ -204,11 +204,11 @@
   },
   "sushiUnlockCosts": {
     "Sashimi": { "mainIngredient": 5, "rice": 0, "seaweed": 0, "mirin": 0 },
-    "Nigiri": { "mainIngredient": 4, "rice": 5, "seaweed": 0, "mirin": 3 },
-    "Gunkan": { "mainIngredient": 3, "rice": 7, "seaweed": 2, "mirin": 2 },
-    "Maki": { "mainIngredient": 3, "rice": 6, "seaweed": 2, "mirin": 2 },
-    "variationGarnish": 2,
-    "omakaseIngredient": 3
+    "Nigiri": { "mainIngredient": 4, "rice": 9, "seaweed": 0, "mirin": 3 },
+    "Gunkan": { "mainIngredient": 3, "rice": 8, "seaweed": 3, "mirin": 2 },
+    "Maki": { "mainIngredient": 3, "rice": 7, "seaweed": 3, "mirin": 2 },
+    "variationGarnish": 3,
+    "omakaseIngredient": 5
   },
   "sushiUpgradeCosts": {
     "Abalone": [5, 7, 9, 11],
@@ -268,15 +268,15 @@
   },
   "giftboxes": {
     "weights": {
-      "resources": 30,
+      "resources": 35,
       "unlockIngredients": 10,
-      "staples": 15
+      "staples": 20
     },
     "unlockIngredientWeights": {
-      "focus": 4,
-      "otherSushi": 2,
-      "upgrades": 2,
-      "garnishes": 1,
+      "focus": 6,
+      "otherSushi": 3,
+      "upgrades": 4,
+      "garnishes": 2,
       "kitchenMaterials": 2
     },
     "focus": {
