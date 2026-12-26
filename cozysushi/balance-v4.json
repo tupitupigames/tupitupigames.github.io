@@ -414,6 +414,13 @@
       { "cost": { "stars": 500 }, "speedBonusPercent": 20 },
       { "cost": { "stars": 1000 }, "speedBonusPercent": 35 },
       { "cost": { "stars": 2000 }, "speedBonusPercent": 50 }
+    ],
+    "kitchen": [
+      { "chefs": 1, "waiters": 1, "prepStations": 1, "freezers": 1, "largePans": 1, "stove": 0 },
+      { "cost": { "stars": 2500 }, "chefs": 2, "waiters": 2, "prepStations": 2, "freezers": 1, "largePans": 1, "stove": 0 },
+      { "cost": { "stars": 5000 }, "chefs": 2, "waiters": 3, "prepStations": 2, "freezers": 1, "largePans": 1, "stove": 1 },
+      { "cost": { "stars": 7500, "badges": 5 }, "chefs": 2, "waiters": 4, "prepStations": 2, "freezers": 2, "largePans": 1, "stove": 1 },
+      { "cost": { "stars": 10000, "badges": 10 }, "chefs": 3, "waiters": 5, "prepStations": 3, "freezers": 2, "largePans": 2, "stove": 1 }
     ]
   },
   "staffLevels": {
