@@ -9,8 +9,10 @@
   "showSpeedUpButton": false,
   "showCombinedBoostButton": true,
   "patienceTapRestoreSeconds": 15,
+  "fastForwardMultiplier": 2,
   "speedPowerUp": {
     "multiplier": 5,
+    "shiftClockMultiplier": 4,
     "durationSeconds": 120
   },
   "dailyMissionTargets": {
@@ -176,16 +178,17 @@
     ]
   },
   "patronSpawn": {
-    "intervalSeconds": 30,
+    "intervalSeconds": 35,
+    "restaurantBoostArrivalMultiplier": 2.5,
     "reductionN": 100.0,
     "reductionPerDiscovery": 1.0,
     "minimumReductionN": 1.0,
-    "startingChance": 0.30,
-    "missedRollMultiplier": 1.25,
+    "startingChance": 0.25,
+    "missedRollMultiplier": 1.15,
     "manualSushiServingOddsMultiplier": 0.75,
     "manualSushiServingRollChance": 0,
-    "missedRollTableIncrement": 0.25,
-    "occupiedClockRate": 0.5
+    "missedRollTableIncrement": 0.2,
+    "occupiedClockRate": 0.35
   },
   "santaSpawn": {
     "giftboxesPerDay": 3,
