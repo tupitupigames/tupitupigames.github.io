@@ -615,15 +615,15 @@
   "ingredients": {
     "Salmon": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 5
     },
     "Tuna": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 2
+      "baseSalePrice": 3
     },
     "SalmonBelly": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 2
     },
     "Ootoro": {
       "pricePerTenPortions": 23,
@@ -631,7 +631,7 @@
     },
     "Egg": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 0.5
+      "baseSalePrice": 1.5
     },
     "Tobiko": {
       "pricePerTenPortions": 15,
@@ -639,55 +639,55 @@
     },
     "Ikura": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1.5
+      "baseSalePrice": 4
     },
     "Swordfish": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 3
     },
     "Ika": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 3
     },
     "Shrimp": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 1.5
+      "baseSalePrice": 4
     },
     "Uni": {
       "pricePerTenPortions": 38,
-      "baseSalePrice": 5
+      "baseSalePrice": 1.5
     },
     "Unagi": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 3
+      "baseSalePrice": 1
     },
     "Yellowtail": {
       "pricePerTenPortions": 38,
-      "baseSalePrice": 5
+      "baseSalePrice": 1.5
     },
     "Amberjack": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 4
     },
     "SeaBream": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 1.5
+      "baseSalePrice": 4
     },
     "Mackerel": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 1.5
+      "baseSalePrice": 3
     },
     "HorseMackerel": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 3
     },
     "Sardine": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 1.5
+      "baseSalePrice": 3
     },
     "Bonito": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 4
     },
     "Octopus": {
       "pricePerTenPortions": 15,
@@ -695,71 +695,71 @@
     },
     "Scallop": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 3
+      "baseSalePrice": 1.5
     },
     "SurfClam": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 1.5
     },
     "ArkShell": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 1.5
     },
     "SweetShrimp": {
       "pricePerTenPortions": 15,
-      "baseSalePrice": 2.5
+      "baseSalePrice": 2
     },
     "SnowCrab": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 3.5
+      "baseSalePrice": 3
     },
     "Abalone": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 3.5
+      "baseSalePrice": 2
     },
     "Anago": {
       "pricePerTenPortions": 23,
-      "baseSalePrice": 2.25
+      "baseSalePrice": 1
     },
     "Cucumber": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 0.5
+      "baseSalePrice": 3.5
     },
     "Avocado": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 3
     },
     "PickledDaikon": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 0.5
+      "baseSalePrice": 2.5
     },
     "Kampyo": {
       "pricePerTenPortions": 38,
-      "baseSalePrice": 4.5
+      "baseSalePrice": 2
     },
     "Shiitake": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 2
     },
     "Inari": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 1.5
     },
     "Natto": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 2
     },
     "Wakame": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 1
+      "baseSalePrice": 2.5
     },
     "Corn": {
       "pricePerTenPortions": 8,
-      "baseSalePrice": 0.5
+      "baseSalePrice": 2.5
     },
     "Lobster": {
       "pricePerTenPortions": 30,
-      "baseSalePrice": 3.5
+      "baseSalePrice": 5
     },
     "SeaGrapes": {
       "pricePerTenPortions": 15,
